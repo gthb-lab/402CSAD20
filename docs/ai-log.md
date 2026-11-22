@@ -766,7 +766,7 @@ CI заповнюється після успішних запусків GitHub 
 Дані:
 - Workflow: CI (.github/workflows/ci.yml), тригери: push і pull_request до develop та master.
 - Успішний запуск для PR lab1/finish (#1), гілка feature/hello-python:
-  https://github.com/gthb-lab/csad_KI402_SmolynskyiRB_v2/actions/runs/41637297291
+  (https://github.com/gthb-lab/402CSAD20/actions/runs/42230050110)
 - Job (matrix): ubuntu-latest: успішно, 30 с; windows-latest: успішно, 40 с;
   macos-latest: успішно, 25 с. Загальна тривалість запуску 44 с.
 - Артефакти (виконуваний файл hello): hello-ubuntu-latest, hello-windows-latest,
