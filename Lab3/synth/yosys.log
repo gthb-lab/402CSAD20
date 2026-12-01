@@ -1,0 +1,1551 @@
+
+ /----------------------------------------------------------------------------\
+ |                                                                            |
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |                                                                            |
+ |  Copyright (C) 2012 - 2020  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |                                                                            |
+ |  Permission to use, copy, modify, and/or distribute this software for any  |
+ |  purpose with or without fee is hereby granted, provided that the above    |
+ |  copyright notice and this permission notice appear in all copies.         |
+ |                                                                            |
+ |  THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES  |
+ |  WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF          |
+ |  MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR   |
+ |  ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES    |
+ |  WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN     |
+ |  ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF   |
+ |  OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.            |
+ |                                                                            |
+ \----------------------------------------------------------------------------/
+
+ Yosys 0.33 (git sha1 2584903a060)
+
+
+-- Running command `read_verilog ../src/i2c_clk_gen.v ../src/i2c_master_tx.v ../src/i2c_master_rx.v ../src/i2c_top.v; synth_ice40 -top i2c_top -json i2c_top.json; stat' --
+
+1. Executing Verilog-2005 frontend: ../src/i2c_clk_gen.v
+Parsing Verilog input from `../src/i2c_clk_gen.v' to AST representation.
+Generating RTLIL representation for module `\i2c_clk_gen'.
+Successfully finished Verilog frontend.
+
+2. Executing Verilog-2005 frontend: ../src/i2c_master_tx.v
+Parsing Verilog input from `../src/i2c_master_tx.v' to AST representation.
+Generating RTLIL representation for module `\i2c_master_tx'.
+Successfully finished Verilog frontend.
+
+3. Executing Verilog-2005 frontend: ../src/i2c_master_rx.v
+Parsing Verilog input from `../src/i2c_master_rx.v' to AST representation.
+Generating RTLIL representation for module `\i2c_master_rx'.
+Successfully finished Verilog frontend.
+
+4. Executing Verilog-2005 frontend: ../src/i2c_top.v
+Parsing Verilog input from `../src/i2c_top.v' to AST representation.
+Warning: Yosys has only limited support for tri-state logic at the moment. (../src/i2c_top.v:57)
+Warning: Yosys has only limited support for tri-state logic at the moment. (../src/i2c_top.v:58)
+Generating RTLIL representation for module `\i2c_top'.
+Successfully finished Verilog frontend.
+
+5. Executing SYNTH_ICE40 pass.
+
+5.1. Executing Verilog-2005 frontend: /usr/bin/../share/yosys/ice40/cells_sim.v
+Parsing Verilog input from `/usr/bin/../share/yosys/ice40/cells_sim.v' to AST representation.
+Generating RTLIL representation for module `\SB_IO'.
+Generating RTLIL representation for module `\SB_GB_IO'.
+Generating RTLIL representation for module `\SB_GB'.
+Generating RTLIL representation for module `\SB_LUT4'.
+Generating RTLIL representation for module `\SB_CARRY'.
+Generating RTLIL representation for module `\SB_DFF'.
+Generating RTLIL representation for module `\SB_DFFE'.
+Generating RTLIL representation for module `\SB_DFFSR'.
+Generating RTLIL representation for module `\SB_DFFR'.
+Generating RTLIL representation for module `\SB_DFFSS'.
+Generating RTLIL representation for module `\SB_DFFS'.
+Generating RTLIL representation for module `\SB_DFFESR'.
+Generating RTLIL representation for module `\SB_DFFER'.
+Generating RTLIL representation for module `\SB_DFFESS'.
+Generating RTLIL representation for module `\SB_DFFES'.
+Generating RTLIL representation for module `\SB_DFFN'.
+Generating RTLIL representation for module `\SB_DFFNE'.
+Generating RTLIL representation for module `\SB_DFFNSR'.
+Generating RTLIL representation for module `\SB_DFFNR'.
+Generating RTLIL representation for module `\SB_DFFNSS'.
+Generating RTLIL representation for module `\SB_DFFNS'.
+Generating RTLIL representation for module `\SB_DFFNESR'.
+Generating RTLIL representation for module `\SB_DFFNER'.
+Generating RTLIL representation for module `\SB_DFFNESS'.
+Generating RTLIL representation for module `\SB_DFFNES'.
+Generating RTLIL representation for module `\SB_RAM40_4K'.
+Generating RTLIL representation for module `\SB_RAM40_4KNR'.
+Generating RTLIL representation for module `\SB_RAM40_4KNW'.
+Generating RTLIL representation for module `\SB_RAM40_4KNRNW'.
+Generating RTLIL representation for module `\ICESTORM_LC'.
+Generating RTLIL representation for module `\SB_PLL40_CORE'.
+Generating RTLIL representation for module `\SB_PLL40_PAD'.
+Generating RTLIL representation for module `\SB_PLL40_2_PAD'.
+Generating RTLIL representation for module `\SB_PLL40_2F_CORE'.
+Generating RTLIL representation for module `\SB_PLL40_2F_PAD'.
+Generating RTLIL representation for module `\SB_WARMBOOT'.
+Generating RTLIL representation for module `\SB_SPRAM256KA'.
+Generating RTLIL representation for module `\SB_HFOSC'.
+Generating RTLIL representation for module `\SB_LFOSC'.
+Generating RTLIL representation for module `\SB_RGBA_DRV'.
+Generating RTLIL representation for module `\SB_LED_DRV_CUR'.
+Generating RTLIL representation for module `\SB_RGB_DRV'.
+Generating RTLIL representation for module `\SB_I2C'.
+Generating RTLIL representation for module `\SB_SPI'.
+Generating RTLIL representation for module `\SB_LEDDA_IP'.
+Generating RTLIL representation for module `\SB_FILTER_50NS'.
+Generating RTLIL representation for module `\SB_IO_I3C'.
+Generating RTLIL representation for module `\SB_IO_OD'.
+Generating RTLIL representation for module `\SB_MAC16'.
+Generating RTLIL representation for module `\ICESTORM_RAM'.
+Successfully finished Verilog frontend.
+
+5.2. Executing HIERARCHY pass (managing design hierarchy).
+
+5.2.1. Analyzing design hierarchy..
+Top module:  \i2c_top
+Used module:     \i2c_master_rx
+Used module:     \i2c_master_tx
+Used module:     \i2c_clk_gen
+Parameter \CLK_FREQ = 24000000
+Parameter \SCL_FREQ = 200000
+
+5.2.2. Executing AST frontend in derive mode using pre-parsed AST for module `\i2c_clk_gen'.
+Parameter \CLK_FREQ = 24000000
+Parameter \SCL_FREQ = 200000
+Generating RTLIL representation for module `$paramod$cffe034cd1a1fe1d50ce25fa5c20be8202036ec6\i2c_clk_gen'.
+
+5.2.3. Analyzing design hierarchy..
+Top module:  \i2c_top
+Used module:     \i2c_master_rx
+Used module:     \i2c_master_tx
+Used module:     $paramod$cffe034cd1a1fe1d50ce25fa5c20be8202036ec6\i2c_clk_gen
+
+5.2.4. Analyzing design hierarchy..
+Top module:  \i2c_top
+Used module:     \i2c_master_rx
+Used module:     \i2c_master_tx
+Used module:     $paramod$cffe034cd1a1fe1d50ce25fa5c20be8202036ec6\i2c_clk_gen
+Removing unused module `\i2c_clk_gen'.
+Removed 1 unused modules.
+
+5.3. Executing PROC pass (convert processes to netlists).
+
+5.3.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+5.3.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 1 switch rules as full_case in process $proc$/usr/bin/../share/yosys/ice40/cells_sim.v:1414$296 in module SB_DFFNES.
+Marked 1 switch rules as full_case in process $proc$/usr/bin/../share/yosys/ice40/cells_sim.v:1353$289 in module SB_DFFNESS.
+Marked 1 switch rules as full_case in process $proc$/usr/bin/../share/yosys/ice40/cells_sim.v:1273$285 in module SB_DFFNER.
+Marked 1 switch rules as full_case in process $proc$/usr/bin/../share/yosys/ice40/cells_sim.v:1212$278 in module SB_DFFNESR.
+Marked 1 switch rules as full_case in process $proc$/usr/bin/../share/yosys/ice40/cells_sim.v:1138$275 in module SB_DFFNS.
+Marked 1 switch rules as full_case in process $proc$/usr/bin/../share/yosys/ice40/cells_sim.v:1088$272 in module SB_DFFNSS.
+Marked 1 switch rules as full_case in process $proc$/usr/bin/../share/yosys/ice40/cells_sim.v:1017$269 in module SB_DFFNR.
+Marked 1 switch rules as full_case in process $proc$/usr/bin/../share/yosys/ice40/cells_sim.v:967$266 in module SB_DFFNSR.
+Marked 1 switch rules as full_case in process $proc$/usr/bin/../share/yosys/ice40/cells_sim.v:803$258 in module SB_DFFES.
+Marked 1 switch rules as full_case in process $proc$/usr/bin/../share/yosys/ice40/cells_sim.v:742$251 in module SB_DFFESS.
+Marked 1 switch rules as full_case in process $proc$/usr/bin/../share/yosys/ice40/cells_sim.v:662$247 in module SB_DFFER.
+Marked 1 switch rules as full_case in process $proc$/usr/bin/../share/yosys/ice40/cells_sim.v:601$240 in module SB_DFFESR.
+Marked 1 switch rules as full_case in process $proc$/usr/bin/../share/yosys/ice40/cells_sim.v:527$237 in module SB_DFFS.
+Marked 1 switch rules as full_case in process $proc$/usr/bin/../share/yosys/ice40/cells_sim.v:477$234 in module SB_DFFSS.
+Marked 1 switch rules as full_case in process $proc$/usr/bin/../share/yosys/ice40/cells_sim.v:406$231 in module SB_DFFR.
+Marked 1 switch rules as full_case in process $proc$/usr/bin/../share/yosys/ice40/cells_sim.v:356$228 in module SB_DFFSR.
+Marked 9 switch rules as full_case in process $proc$../src/i2c_master_rx.v:55$28 in module i2c_master_rx.
+Marked 7 switch rules as full_case in process $proc$../src/i2c_master_tx.v:56$7 in module i2c_master_tx.
+Marked 2 switch rules as full_case in process $proc$../src/i2c_clk_gen.v:35$436 in module $paramod$cffe034cd1a1fe1d50ce25fa5c20be8202036ec6\i2c_clk_gen.
+Removed a total of 0 dead cases.
+
+5.3.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 10 redundant assignments.
+Promoted 44 assignments to connections.
+
+5.3.4. Executing PROC_INIT pass (extract init attributes).
+Found init rule in `\SB_DFFNES.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:0$299'.
+  Set init value: \Q = 1'0
+Found init rule in `\SB_DFFNESS.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:0$295'.
+  Set init value: \Q = 1'0
+Found init rule in `\SB_DFFNER.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:0$288'.
+  Set init value: \Q = 1'0
+Found init rule in `\SB_DFFNESR.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:0$284'.
+  Set init value: \Q = 1'0
+Found init rule in `\SB_DFFNS.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:0$277'.
+  Set init value: \Q = 1'0
+Found init rule in `\SB_DFFNSS.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:0$274'.
+  Set init value: \Q = 1'0
+Found init rule in `\SB_DFFNR.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:0$271'.
+  Set init value: \Q = 1'0
+Found init rule in `\SB_DFFNSR.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:0$268'.
+  Set init value: \Q = 1'0
+Found init rule in `\SB_DFFNE.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:0$265'.
+  Set init value: \Q = 1'0
+Found init rule in `\SB_DFFN.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:0$263'.
+  Set init value: \Q = 1'0
+Found init rule in `\SB_DFFES.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:0$261'.
+  Set init value: \Q = 1'0
+Found init rule in `\SB_DFFESS.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:0$257'.
+  Set init value: \Q = 1'0
+Found init rule in `\SB_DFFER.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:0$250'.
+  Set init value: \Q = 1'0
+Found init rule in `\SB_DFFESR.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:0$246'.
+  Set init value: \Q = 1'0
+Found init rule in `\SB_DFFS.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:0$239'.
+  Set init value: \Q = 1'0
+Found init rule in `\SB_DFFSS.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:0$236'.
+  Set init value: \Q = 1'0
+Found init rule in `\SB_DFFR.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:0$233'.
+  Set init value: \Q = 1'0
+Found init rule in `\SB_DFFSR.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:0$230'.
+  Set init value: \Q = 1'0
+Found init rule in `\SB_DFFE.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:0$227'.
+  Set init value: \Q = 1'0
+Found init rule in `\SB_DFF.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:0$225'.
+  Set init value: \Q = 1'0
+Found init rule in `\i2c_master_rx.$proc$../src/i2c_master_rx.v:0$45'.
+  Set init value: \scl_oe = 1'0
+  Set init value: \sda_oe = 1'0
+  Set init value: \nack = 1'0
+  Set init value: \rx_data = 8'00000000
+  Set init value: \rx_valid = 1'0
+Found init rule in `\i2c_master_rx.$proc$../src/i2c_master_rx.v:43$44'.
+  Set init value: \nack_r = 1'0
+Found init rule in `\i2c_master_rx.$proc$../src/i2c_master_rx.v:42$43'.
+  Set init value: \shreg = 8'00000000
+Found init rule in `\i2c_master_rx.$proc$../src/i2c_master_rx.v:41$42'.
+  Set init value: \bit_idx = 3'111
+Found init rule in `\i2c_master_rx.$proc$../src/i2c_master_rx.v:40$41'.
+  Set init value: \q = 2'00
+Found init rule in `\i2c_master_rx.$proc$../src/i2c_master_rx.v:39$40'.
+  Set init value: \state = 3'000
+Found init rule in `\i2c_master_tx.$proc$../src/i2c_master_tx.v:0$26'.
+  Set init value: \scl_oe = 1'0
+  Set init value: \sda_oe = 1'0
+  Set init value: \done = 1'0
+  Set init value: \nack = 1'0
+Found init rule in `\i2c_master_tx.$proc$../src/i2c_master_tx.v:45$25'.
+  Set init value: \nack_r = 1'0
+Found init rule in `\i2c_master_tx.$proc$../src/i2c_master_tx.v:44$24'.
+  Set init value: \data_r = 8'00000000
+Found init rule in `\i2c_master_tx.$proc$../src/i2c_master_tx.v:43$23'.
+  Set init value: \shreg = 8'00000000
+Found init rule in `\i2c_master_tx.$proc$../src/i2c_master_tx.v:42$22'.
+  Set init value: \bit_idx = 3'111
+Found init rule in `\i2c_master_tx.$proc$../src/i2c_master_tx.v:41$21'.
+  Set init value: \q = 2'00
+Found init rule in `\i2c_master_tx.$proc$../src/i2c_master_tx.v:40$20'.
+  Set init value: \state = 3'000
+Found init rule in `$paramod$cffe034cd1a1fe1d50ce25fa5c20be8202036ec6\i2c_clk_gen.$proc$../src/i2c_clk_gen.v:0$440'.
+  Set init value: \qtick = 1'0
+Found init rule in `$paramod$cffe034cd1a1fe1d50ce25fa5c20be8202036ec6\i2c_clk_gen.$proc$../src/i2c_clk_gen.v:31$439'.
+  Set init value: \cnt = 5'00000
+
+5.3.5. Executing PROC_ARST pass (detect async resets in processes).
+Found async reset \S in `\SB_DFFNES.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:1414$296'.
+Found async reset \R in `\SB_DFFNER.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:1273$285'.
+Found async reset \S in `\SB_DFFNS.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:1138$275'.
+Found async reset \R in `\SB_DFFNR.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:1017$269'.
+Found async reset \S in `\SB_DFFES.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:803$258'.
+Found async reset \R in `\SB_DFFER.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:662$247'.
+Found async reset \S in `\SB_DFFS.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:527$237'.
+Found async reset \R in `\SB_DFFR.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:406$231'.
+
+5.3.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~48 debug messages>
+
+5.3.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\SB_DFFNES.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:0$299'.
+Creating decoders for process `\SB_DFFNES.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:1414$296'.
+     1/1: $0\Q[0:0]
+Creating decoders for process `\SB_DFFNESS.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:0$295'.
+Creating decoders for process `\SB_DFFNESS.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:1353$289'.
+     1/1: $0\Q[0:0]
+Creating decoders for process `\SB_DFFNER.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:0$288'.
+Creating decoders for process `\SB_DFFNER.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:1273$285'.
+     1/1: $0\Q[0:0]
+Creating decoders for process `\SB_DFFNESR.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:0$284'.
+Creating decoders for process `\SB_DFFNESR.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:1212$278'.
+     1/1: $0\Q[0:0]
+Creating decoders for process `\SB_DFFNS.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:0$277'.
+Creating decoders for process `\SB_DFFNS.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:1138$275'.
+     1/1: $0\Q[0:0]
+Creating decoders for process `\SB_DFFNSS.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:0$274'.
+Creating decoders for process `\SB_DFFNSS.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:1088$272'.
+     1/1: $0\Q[0:0]
+Creating decoders for process `\SB_DFFNR.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:0$271'.
+Creating decoders for process `\SB_DFFNR.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:1017$269'.
+     1/1: $0\Q[0:0]
+Creating decoders for process `\SB_DFFNSR.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:0$268'.
+Creating decoders for process `\SB_DFFNSR.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:967$266'.
+     1/1: $0\Q[0:0]
+Creating decoders for process `\SB_DFFNE.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:0$265'.
+Creating decoders for process `\SB_DFFNE.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:922$264'.
+     1/1: $0\Q[0:0]
+Creating decoders for process `\SB_DFFN.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:0$263'.
+Creating decoders for process `\SB_DFFN.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:882$262'.
+Creating decoders for process `\SB_DFFES.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:0$261'.
+Creating decoders for process `\SB_DFFES.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:803$258'.
+     1/1: $0\Q[0:0]
+Creating decoders for process `\SB_DFFESS.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:0$257'.
+Creating decoders for process `\SB_DFFESS.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:742$251'.
+     1/1: $0\Q[0:0]
+Creating decoders for process `\SB_DFFER.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:0$250'.
+Creating decoders for process `\SB_DFFER.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:662$247'.
+     1/1: $0\Q[0:0]
+Creating decoders for process `\SB_DFFESR.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:0$246'.
+Creating decoders for process `\SB_DFFESR.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:601$240'.
+     1/1: $0\Q[0:0]
+Creating decoders for process `\SB_DFFS.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:0$239'.
+Creating decoders for process `\SB_DFFS.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:527$237'.
+     1/1: $0\Q[0:0]
+Creating decoders for process `\SB_DFFSS.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:0$236'.
+Creating decoders for process `\SB_DFFSS.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:477$234'.
+     1/1: $0\Q[0:0]
+Creating decoders for process `\SB_DFFR.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:0$233'.
+Creating decoders for process `\SB_DFFR.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:406$231'.
+     1/1: $0\Q[0:0]
+Creating decoders for process `\SB_DFFSR.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:0$230'.
+Creating decoders for process `\SB_DFFSR.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:356$228'.
+     1/1: $0\Q[0:0]
+Creating decoders for process `\SB_DFFE.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:0$227'.
+Creating decoders for process `\SB_DFFE.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:311$226'.
+     1/1: $0\Q[0:0]
+Creating decoders for process `\SB_DFF.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:0$225'.
+Creating decoders for process `\SB_DFF.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:271$224'.
+Creating decoders for process `\i2c_master_rx.$proc$../src/i2c_master_rx.v:0$45'.
+Creating decoders for process `\i2c_master_rx.$proc$../src/i2c_master_rx.v:43$44'.
+Creating decoders for process `\i2c_master_rx.$proc$../src/i2c_master_rx.v:42$43'.
+Creating decoders for process `\i2c_master_rx.$proc$../src/i2c_master_rx.v:41$42'.
+Creating decoders for process `\i2c_master_rx.$proc$../src/i2c_master_rx.v:40$41'.
+Creating decoders for process `\i2c_master_rx.$proc$../src/i2c_master_rx.v:39$40'.
+Creating decoders for process `\i2c_master_rx.$proc$../src/i2c_master_rx.v:55$28'.
+     1/10: $0\rx_valid[0:0]
+     2/10: $0\rx_data[7:0]
+     3/10: $0\nack_r[0:0]
+     4/10: $0\shreg[7:0]
+     5/10: $0\bit_idx[2:0]
+     6/10: $0\q[1:0]
+     7/10: $0\state[2:0]
+     8/10: $0\nack[0:0]
+     9/10: $0\sda_oe[0:0]
+    10/10: $0\scl_oe[0:0]
+Creating decoders for process `\i2c_master_tx.$proc$../src/i2c_master_tx.v:0$26'.
+Creating decoders for process `\i2c_master_tx.$proc$../src/i2c_master_tx.v:45$25'.
+Creating decoders for process `\i2c_master_tx.$proc$../src/i2c_master_tx.v:44$24'.
+Creating decoders for process `\i2c_master_tx.$proc$../src/i2c_master_tx.v:43$23'.
+Creating decoders for process `\i2c_master_tx.$proc$../src/i2c_master_tx.v:42$22'.
+Creating decoders for process `\i2c_master_tx.$proc$../src/i2c_master_tx.v:41$21'.
+Creating decoders for process `\i2c_master_tx.$proc$../src/i2c_master_tx.v:40$20'.
+Creating decoders for process `\i2c_master_tx.$proc$../src/i2c_master_tx.v:56$7'.
+     1/10: $0\done[0:0]
+     2/10: $0\nack_r[0:0]
+     3/10: $0\data_r[7:0]
+     4/10: $0\shreg[7:0]
+     5/10: $0\bit_idx[2:0]
+     6/10: $0\q[1:0]
+     7/10: $0\state[2:0]
+     8/10: $0\nack[0:0]
+     9/10: $0\sda_oe[0:0]
+    10/10: $0\scl_oe[0:0]
+Creating decoders for process `$paramod$cffe034cd1a1fe1d50ce25fa5c20be8202036ec6\i2c_clk_gen.$proc$../src/i2c_clk_gen.v:0$440'.
+Creating decoders for process `$paramod$cffe034cd1a1fe1d50ce25fa5c20be8202036ec6\i2c_clk_gen.$proc$../src/i2c_clk_gen.v:31$439'.
+Creating decoders for process `$paramod$cffe034cd1a1fe1d50ce25fa5c20be8202036ec6\i2c_clk_gen.$proc$../src/i2c_clk_gen.v:35$436'.
+     1/2: $0\qtick[0:0]
+     2/2: $0\cnt[4:0]
+
+5.3.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+5.3.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\SB_DFFNES.\Q' using process `\SB_DFFNES.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:1414$296'.
+  created $adff cell `$procdff$936' with negative edge clock and positive level reset.
+Creating register for signal `\SB_DFFNESS.\Q' using process `\SB_DFFNESS.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:1353$289'.
+  created $dff cell `$procdff$937' with negative edge clock.
+Creating register for signal `\SB_DFFNER.\Q' using process `\SB_DFFNER.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:1273$285'.
+  created $adff cell `$procdff$938' with negative edge clock and positive level reset.
+Creating register for signal `\SB_DFFNESR.\Q' using process `\SB_DFFNESR.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:1212$278'.
+  created $dff cell `$procdff$939' with negative edge clock.
+Creating register for signal `\SB_DFFNS.\Q' using process `\SB_DFFNS.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:1138$275'.
+  created $adff cell `$procdff$940' with negative edge clock and positive level reset.
+Creating register for signal `\SB_DFFNSS.\Q' using process `\SB_DFFNSS.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:1088$272'.
+  created $dff cell `$procdff$941' with negative edge clock.
+Creating register for signal `\SB_DFFNR.\Q' using process `\SB_DFFNR.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:1017$269'.
+  created $adff cell `$procdff$942' with negative edge clock and positive level reset.
+Creating register for signal `\SB_DFFNSR.\Q' using process `\SB_DFFNSR.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:967$266'.
+  created $dff cell `$procdff$943' with negative edge clock.
+Creating register for signal `\SB_DFFNE.\Q' using process `\SB_DFFNE.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:922$264'.
+  created $dff cell `$procdff$944' with negative edge clock.
+Creating register for signal `\SB_DFFN.\Q' using process `\SB_DFFN.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:882$262'.
+  created $dff cell `$procdff$945' with negative edge clock.
+Creating register for signal `\SB_DFFES.\Q' using process `\SB_DFFES.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:803$258'.
+  created $adff cell `$procdff$946' with positive edge clock and positive level reset.
+Creating register for signal `\SB_DFFESS.\Q' using process `\SB_DFFESS.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:742$251'.
+  created $dff cell `$procdff$947' with positive edge clock.
+Creating register for signal `\SB_DFFER.\Q' using process `\SB_DFFER.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:662$247'.
+  created $adff cell `$procdff$948' with positive edge clock and positive level reset.
+Creating register for signal `\SB_DFFESR.\Q' using process `\SB_DFFESR.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:601$240'.
+  created $dff cell `$procdff$949' with positive edge clock.
+Creating register for signal `\SB_DFFS.\Q' using process `\SB_DFFS.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:527$237'.
+  created $adff cell `$procdff$950' with positive edge clock and positive level reset.
+Creating register for signal `\SB_DFFSS.\Q' using process `\SB_DFFSS.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:477$234'.
+  created $dff cell `$procdff$951' with positive edge clock.
+Creating register for signal `\SB_DFFR.\Q' using process `\SB_DFFR.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:406$231'.
+  created $adff cell `$procdff$952' with positive edge clock and positive level reset.
+Creating register for signal `\SB_DFFSR.\Q' using process `\SB_DFFSR.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:356$228'.
+  created $dff cell `$procdff$953' with positive edge clock.
+Creating register for signal `\SB_DFFE.\Q' using process `\SB_DFFE.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:311$226'.
+  created $dff cell `$procdff$954' with positive edge clock.
+Creating register for signal `\SB_DFF.\Q' using process `\SB_DFF.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:271$224'.
+  created $dff cell `$procdff$955' with positive edge clock.
+Creating register for signal `\i2c_master_rx.\scl_oe' using process `\i2c_master_rx.$proc$../src/i2c_master_rx.v:55$28'.
+  created $dff cell `$procdff$956' with positive edge clock.
+Creating register for signal `\i2c_master_rx.\sda_oe' using process `\i2c_master_rx.$proc$../src/i2c_master_rx.v:55$28'.
+  created $dff cell `$procdff$957' with positive edge clock.
+Creating register for signal `\i2c_master_rx.\nack' using process `\i2c_master_rx.$proc$../src/i2c_master_rx.v:55$28'.
+  created $dff cell `$procdff$958' with positive edge clock.
+Creating register for signal `\i2c_master_rx.\state' using process `\i2c_master_rx.$proc$../src/i2c_master_rx.v:55$28'.
+  created $dff cell `$procdff$959' with positive edge clock.
+Creating register for signal `\i2c_master_rx.\q' using process `\i2c_master_rx.$proc$../src/i2c_master_rx.v:55$28'.
+  created $dff cell `$procdff$960' with positive edge clock.
+Creating register for signal `\i2c_master_rx.\bit_idx' using process `\i2c_master_rx.$proc$../src/i2c_master_rx.v:55$28'.
+  created $dff cell `$procdff$961' with positive edge clock.
+Creating register for signal `\i2c_master_rx.\shreg' using process `\i2c_master_rx.$proc$../src/i2c_master_rx.v:55$28'.
+  created $dff cell `$procdff$962' with positive edge clock.
+Creating register for signal `\i2c_master_rx.\nack_r' using process `\i2c_master_rx.$proc$../src/i2c_master_rx.v:55$28'.
+  created $dff cell `$procdff$963' with positive edge clock.
+Creating register for signal `\i2c_master_rx.\rx_data' using process `\i2c_master_rx.$proc$../src/i2c_master_rx.v:55$28'.
+  created $dff cell `$procdff$964' with positive edge clock.
+Creating register for signal `\i2c_master_rx.\rx_valid' using process `\i2c_master_rx.$proc$../src/i2c_master_rx.v:55$28'.
+  created $dff cell `$procdff$965' with positive edge clock.
+Creating register for signal `\i2c_master_tx.\scl_oe' using process `\i2c_master_tx.$proc$../src/i2c_master_tx.v:56$7'.
+  created $dff cell `$procdff$966' with positive edge clock.
+Creating register for signal `\i2c_master_tx.\sda_oe' using process `\i2c_master_tx.$proc$../src/i2c_master_tx.v:56$7'.
+  created $dff cell `$procdff$967' with positive edge clock.
+Creating register for signal `\i2c_master_tx.\done' using process `\i2c_master_tx.$proc$../src/i2c_master_tx.v:56$7'.
+  created $dff cell `$procdff$968' with positive edge clock.
+Creating register for signal `\i2c_master_tx.\nack' using process `\i2c_master_tx.$proc$../src/i2c_master_tx.v:56$7'.
+  created $dff cell `$procdff$969' with positive edge clock.
+Creating register for signal `\i2c_master_tx.\state' using process `\i2c_master_tx.$proc$../src/i2c_master_tx.v:56$7'.
+  created $dff cell `$procdff$970' with positive edge clock.
+Creating register for signal `\i2c_master_tx.\q' using process `\i2c_master_tx.$proc$../src/i2c_master_tx.v:56$7'.
+  created $dff cell `$procdff$971' with positive edge clock.
+Creating register for signal `\i2c_master_tx.\bit_idx' using process `\i2c_master_tx.$proc$../src/i2c_master_tx.v:56$7'.
+  created $dff cell `$procdff$972' with positive edge clock.
+Creating register for signal `\i2c_master_tx.\shreg' using process `\i2c_master_tx.$proc$../src/i2c_master_tx.v:56$7'.
+  created $dff cell `$procdff$973' with positive edge clock.
+Creating register for signal `\i2c_master_tx.\data_r' using process `\i2c_master_tx.$proc$../src/i2c_master_tx.v:56$7'.
+  created $dff cell `$procdff$974' with positive edge clock.
+Creating register for signal `\i2c_master_tx.\nack_r' using process `\i2c_master_tx.$proc$../src/i2c_master_tx.v:56$7'.
+  created $dff cell `$procdff$975' with positive edge clock.
+Creating register for signal `$paramod$cffe034cd1a1fe1d50ce25fa5c20be8202036ec6\i2c_clk_gen.\qtick' using process `$paramod$cffe034cd1a1fe1d50ce25fa5c20be8202036ec6\i2c_clk_gen.$proc$../src/i2c_clk_gen.v:35$436'.
+  created $dff cell `$procdff$976' with positive edge clock.
+Creating register for signal `$paramod$cffe034cd1a1fe1d50ce25fa5c20be8202036ec6\i2c_clk_gen.\cnt' using process `$paramod$cffe034cd1a1fe1d50ce25fa5c20be8202036ec6\i2c_clk_gen.$proc$../src/i2c_clk_gen.v:35$436'.
+  created $dff cell `$procdff$977' with positive edge clock.
+
+5.3.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+5.3.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Removing empty process `SB_DFFNES.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:0$299'.
+Found and cleaned up 1 empty switch in `\SB_DFFNES.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:1414$296'.
+Removing empty process `SB_DFFNES.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:1414$296'.
+Removing empty process `SB_DFFNESS.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:0$295'.
+Found and cleaned up 2 empty switches in `\SB_DFFNESS.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:1353$289'.
+Removing empty process `SB_DFFNESS.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:1353$289'.
+Removing empty process `SB_DFFNER.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:0$288'.
+Found and cleaned up 1 empty switch in `\SB_DFFNER.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:1273$285'.
+Removing empty process `SB_DFFNER.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:1273$285'.
+Removing empty process `SB_DFFNESR.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:0$284'.
+Found and cleaned up 2 empty switches in `\SB_DFFNESR.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:1212$278'.
+Removing empty process `SB_DFFNESR.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:1212$278'.
+Removing empty process `SB_DFFNS.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:0$277'.
+Removing empty process `SB_DFFNS.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:1138$275'.
+Removing empty process `SB_DFFNSS.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:0$274'.
+Found and cleaned up 1 empty switch in `\SB_DFFNSS.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:1088$272'.
+Removing empty process `SB_DFFNSS.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:1088$272'.
+Removing empty process `SB_DFFNR.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:0$271'.
+Removing empty process `SB_DFFNR.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:1017$269'.
+Removing empty process `SB_DFFNSR.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:0$268'.
+Found and cleaned up 1 empty switch in `\SB_DFFNSR.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:967$266'.
+Removing empty process `SB_DFFNSR.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:967$266'.
+Removing empty process `SB_DFFNE.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:0$265'.
+Found and cleaned up 1 empty switch in `\SB_DFFNE.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:922$264'.
+Removing empty process `SB_DFFNE.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:922$264'.
+Removing empty process `SB_DFFN.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:0$263'.
+Removing empty process `SB_DFFN.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:882$262'.
+Removing empty process `SB_DFFES.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:0$261'.
+Found and cleaned up 1 empty switch in `\SB_DFFES.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:803$258'.
+Removing empty process `SB_DFFES.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:803$258'.
+Removing empty process `SB_DFFESS.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:0$257'.
+Found and cleaned up 2 empty switches in `\SB_DFFESS.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:742$251'.
+Removing empty process `SB_DFFESS.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:742$251'.
+Removing empty process `SB_DFFER.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:0$250'.
+Found and cleaned up 1 empty switch in `\SB_DFFER.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:662$247'.
+Removing empty process `SB_DFFER.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:662$247'.
+Removing empty process `SB_DFFESR.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:0$246'.
+Found and cleaned up 2 empty switches in `\SB_DFFESR.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:601$240'.
+Removing empty process `SB_DFFESR.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:601$240'.
+Removing empty process `SB_DFFS.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:0$239'.
+Removing empty process `SB_DFFS.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:527$237'.
+Removing empty process `SB_DFFSS.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:0$236'.
+Found and cleaned up 1 empty switch in `\SB_DFFSS.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:477$234'.
+Removing empty process `SB_DFFSS.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:477$234'.
+Removing empty process `SB_DFFR.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:0$233'.
+Removing empty process `SB_DFFR.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:406$231'.
+Removing empty process `SB_DFFSR.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:0$230'.
+Found and cleaned up 1 empty switch in `\SB_DFFSR.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:356$228'.
+Removing empty process `SB_DFFSR.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:356$228'.
+Removing empty process `SB_DFFE.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:0$227'.
+Found and cleaned up 1 empty switch in `\SB_DFFE.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:311$226'.
+Removing empty process `SB_DFFE.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:311$226'.
+Removing empty process `SB_DFF.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:0$225'.
+Removing empty process `SB_DFF.$proc$/usr/bin/../share/yosys/ice40/cells_sim.v:271$224'.
+Removing empty process `i2c_master_rx.$proc$../src/i2c_master_rx.v:0$45'.
+Removing empty process `i2c_master_rx.$proc$../src/i2c_master_rx.v:43$44'.
+Removing empty process `i2c_master_rx.$proc$../src/i2c_master_rx.v:42$43'.
+Removing empty process `i2c_master_rx.$proc$../src/i2c_master_rx.v:41$42'.
+Removing empty process `i2c_master_rx.$proc$../src/i2c_master_rx.v:40$41'.
+Removing empty process `i2c_master_rx.$proc$../src/i2c_master_rx.v:39$40'.
+Found and cleaned up 16 empty switches in `\i2c_master_rx.$proc$../src/i2c_master_rx.v:55$28'.
+Removing empty process `i2c_master_rx.$proc$../src/i2c_master_rx.v:55$28'.
+Removing empty process `i2c_master_tx.$proc$../src/i2c_master_tx.v:0$26'.
+Removing empty process `i2c_master_tx.$proc$../src/i2c_master_tx.v:45$25'.
+Removing empty process `i2c_master_tx.$proc$../src/i2c_master_tx.v:44$24'.
+Removing empty process `i2c_master_tx.$proc$../src/i2c_master_tx.v:43$23'.
+Removing empty process `i2c_master_tx.$proc$../src/i2c_master_tx.v:42$22'.
+Removing empty process `i2c_master_tx.$proc$../src/i2c_master_tx.v:41$21'.
+Removing empty process `i2c_master_tx.$proc$../src/i2c_master_tx.v:40$20'.
+Found and cleaned up 12 empty switches in `\i2c_master_tx.$proc$../src/i2c_master_tx.v:56$7'.
+Removing empty process `i2c_master_tx.$proc$../src/i2c_master_tx.v:56$7'.
+Removing empty process `$paramod$cffe034cd1a1fe1d50ce25fa5c20be8202036ec6\i2c_clk_gen.$proc$../src/i2c_clk_gen.v:0$440'.
+Removing empty process `$paramod$cffe034cd1a1fe1d50ce25fa5c20be8202036ec6\i2c_clk_gen.$proc$../src/i2c_clk_gen.v:31$439'.
+Found and cleaned up 2 empty switches in `$paramod$cffe034cd1a1fe1d50ce25fa5c20be8202036ec6\i2c_clk_gen.$proc$../src/i2c_clk_gen.v:35$436'.
+Removing empty process `$paramod$cffe034cd1a1fe1d50ce25fa5c20be8202036ec6\i2c_clk_gen.$proc$../src/i2c_clk_gen.v:35$436'.
+Cleaned up 48 empty switches.
+
+5.3.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module i2c_top.
+Optimizing module i2c_master_rx.
+<suppressed ~11 debug messages>
+Optimizing module i2c_master_tx.
+<suppressed ~6 debug messages>
+Optimizing module $paramod$cffe034cd1a1fe1d50ce25fa5c20be8202036ec6\i2c_clk_gen.
+
+5.4. Executing FLATTEN pass (flatten design).
+Deleting now unused module i2c_master_rx.
+Deleting now unused module i2c_master_tx.
+Deleting now unused module $paramod$cffe034cd1a1fe1d50ce25fa5c20be8202036ec6\i2c_clk_gen.
+<suppressed ~3 debug messages>
+
+5.5. Executing TRIBUF pass.
+
+5.6. Executing DEMINOUT pass (demote inout ports to input or output).
+
+5.7. Executing OPT_EXPR pass (perform const folding).
+Optimizing module i2c_top.
+
+5.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \i2c_top..
+Removed 1 unused cells and 140 unused wires.
+<suppressed ~2 debug messages>
+
+5.9. Executing CHECK pass (checking for obvious problems).
+Checking module i2c_top...
+Found and reported 0 problems.
+
+5.10. Executing OPT pass (performing simple optimizations).
+
+5.10.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module i2c_top.
+
+5.10.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\i2c_top'.
+<suppressed ~327 debug messages>
+Removed a total of 109 cells.
+
+5.10.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \i2c_top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~22 debug messages>
+
+5.10.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \i2c_top.
+Performed a total of 0 changes.
+
+5.10.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\i2c_top'.
+<suppressed ~24 debug messages>
+Removed a total of 8 cells.
+
+5.10.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.10.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \i2c_top..
+Removed 0 unused cells and 106 unused wires.
+<suppressed ~1 debug messages>
+
+5.10.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module i2c_top.
+
+5.10.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+5.10.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \i2c_top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~22 debug messages>
+
+5.10.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \i2c_top.
+    New ctrl vector for $pmux cell $flatten\u_rx.$procmux$565: { $flatten\u_rx.$procmux$581_CMP $flatten\u_rx.$procmux$525_CMP $auto$opt_reduce.cc:134:opt_pmux$979 }
+    New ctrl vector for $pmux cell $flatten\u_rx.$procmux$657: { $flatten\u_rx.$procmux$581_CMP $flatten\u_rx.$procmux$546_CMP $auto$opt_reduce.cc:134:opt_pmux$981 $flatten\u_rx.$procmux$491_CMP }
+    New ctrl vector for $pmux cell $flatten\u_rx.$procmux$698: { $flatten\u_rx.$procmux$581_CMP $auto$opt_reduce.cc:134:opt_pmux$983 $flatten\u_rx.$procmux$491_CMP }
+    New ctrl vector for $pmux cell $flatten\u_tx.$procmux$903: { $flatten\u_tx.$procmux$806_CMP $auto$opt_reduce.cc:134:opt_pmux$985 $flatten\u_tx.$procmux$731_CMP }
+    New input vector for $reduce_or cell $auto$opt_reduce.cc:128:opt_pmux$984: { $flatten\u_tx.$eq$../src/i2c_master_tx.v:102$12_Y $flatten\u_tx.$eq$../src/i2c_master_tx.v:118$15_Y $flatten\u_tx.$procmux$748_CMP [1] $flatten\u_tx.$procmux$778_CMP [1] }
+  Optimizing cells in module \i2c_top.
+Performed a total of 5 changes.
+
+5.10.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\i2c_top'.
+Removed a total of 0 cells.
+
+5.10.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.10.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \i2c_top..
+
+5.10.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module i2c_top.
+
+5.10.16. Rerunning OPT passes. (Maybe there is more to do..)
+
+5.10.17. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \i2c_top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~22 debug messages>
+
+5.10.18. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \i2c_top.
+Performed a total of 0 changes.
+
+5.10.19. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\i2c_top'.
+Removed a total of 0 cells.
+
+5.10.20. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.10.21. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \i2c_top..
+
+5.10.22. Executing OPT_EXPR pass (perform const folding).
+Optimizing module i2c_top.
+
+5.10.23. Finished OPT passes. (There is nothing left to do.)
+
+5.11. Executing FSM pass (extract and optimize FSM).
+
+5.11.1. Executing FSM_DETECT pass (finding FSMs in design).
+Not marking i2c_top.u_rx.state as FSM state register:
+    Users of register don't seem to benefit from recoding.
+    Register has an initialization value.
+Not marking i2c_top.u_tx.state as FSM state register:
+    Users of register don't seem to benefit from recoding.
+    Register has an initialization value.
+
+5.11.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+
+5.11.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+5.11.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \i2c_top..
+
+5.11.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+5.11.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+
+5.11.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+5.11.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+
+5.12. Executing OPT pass (performing simple optimizations).
+
+5.12.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module i2c_top.
+
+5.12.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\i2c_top'.
+Removed a total of 0 cells.
+
+5.12.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \i2c_top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~22 debug messages>
+
+5.12.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \i2c_top.
+Performed a total of 0 changes.
+
+5.12.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\i2c_top'.
+Removed a total of 0 cells.
+
+5.12.6. Executing OPT_DFF pass (perform DFF optimizations).
+Adding EN signal on $flatten\u_tx.$procdff$975 ($dff) from module i2c_top (D = $flatten\u_tx.$procmux$754_Y, Q = \u_tx.nack_r).
+Adding EN signal on $flatten\u_tx.$procdff$974 ($dff) from module i2c_top (D = \wr_data, Q = \u_tx.data_r).
+Adding EN signal on $flatten\u_tx.$procdff$973 ($dff) from module i2c_top (D = $flatten\u_tx.$procmux$784_Y, Q = \u_tx.shreg).
+Adding EN signal on $flatten\u_tx.$procdff$972 ($dff) from module i2c_top (D = $flatten\u_tx.$procmux$796_Y, Q = \u_tx.bit_idx).
+Adding SRST signal on $flatten\u_tx.$procdff$971 ($dff) from module i2c_top (D = $flatten\u_tx.$procmux$820_Y, Q = \u_tx.q, rval = 2'00).
+Adding EN signal on $auto$ff.cc:266:slice$1042 ($sdff) from module i2c_top (D = $flatten\u_tx.$procmux$820_Y, Q = \u_tx.q).
+Adding SRST signal on $flatten\u_tx.$procdff$970 ($dff) from module i2c_top (D = $flatten\u_tx.$procmux$850_Y, Q = \u_tx.state, rval = 3'000).
+Adding EN signal on $auto$ff.cc:266:slice$1050 ($sdff) from module i2c_top (D = $flatten\u_tx.$procmux$850_Y, Q = \u_tx.state).
+Adding SRST signal on $flatten\u_tx.$procdff$969 ($dff) from module i2c_top (D = $flatten\u_tx.$procmux$863_Y, Q = \u_tx.nack, rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$1068 ($sdff) from module i2c_top (D = \u_tx.nack_r, Q = \u_tx.nack).
+Adding SRST signal on $flatten\u_tx.$procdff$968 ($dff) from module i2c_top (D = $flatten\u_tx.$procmux$728_Y, Q = \u_tx.done, rval = 1'0).
+Adding SRST signal on $flatten\u_tx.$procdff$967 ($dff) from module i2c_top (D = $flatten\u_tx.$procmux$890_Y, Q = \u_tx.sda_oe, rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$1081 ($sdff) from module i2c_top (D = $flatten\u_tx.$procmux$873_Y, Q = \u_tx.sda_oe).
+Adding SRST signal on $flatten\u_tx.$procdff$966 ($dff) from module i2c_top (D = $flatten\u_tx.$procmux$916_Y, Q = \u_tx.scl_oe, rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$1097 ($sdff) from module i2c_top (D = $flatten\u_tx.$procmux$903_Y, Q = \u_tx.scl_oe).
+Adding SRST signal on $flatten\u_rx.$procdff$965 ($dff) from module i2c_top (D = $flatten\u_rx.$procmux$486_Y, Q = \u_rx.rx_valid, rval = 1'0).
+Adding SRST signal on $flatten\u_rx.$procdff$964 ($dff) from module i2c_top (D = $flatten\u_rx.$procmux$510_Y, Q = \u_rx.rx_data, rval = 8'00000000).
+Adding EN signal on $auto$ff.cc:266:slice$1120 ($sdff) from module i2c_top (D = \u_rx.shreg, Q = \u_rx.rx_data).
+Adding EN signal on $flatten\u_rx.$procdff$963 ($dff) from module i2c_top (D = $flatten\u_rx.$procmux$531_Y, Q = \u_rx.nack_r).
+Adding EN signal on $flatten\u_rx.$procdff$962 ($dff) from module i2c_top (D = $flatten\u_rx.$procmux$552_Y, Q = \u_rx.shreg).
+Adding EN signal on $flatten\u_rx.$procdff$961 ($dff) from module i2c_top (D = $flatten\u_rx.$procmux$565_Y, Q = \u_rx.bit_idx).
+Adding SRST signal on $flatten\u_rx.$procdff$960 ($dff) from module i2c_top (D = $flatten\u_rx.$procmux$595_Y, Q = \u_rx.q, rval = 2'00).
+Adding EN signal on $auto$ff.cc:266:slice$1177 ($sdff) from module i2c_top (D = $flatten\u_rx.$procmux$595_Y, Q = \u_rx.q).
+Adding SRST signal on $flatten\u_rx.$procdff$959 ($dff) from module i2c_top (D = $flatten\u_rx.$procmux$634_Y, Q = \u_rx.state, rval = 3'000).
+Adding EN signal on $auto$ff.cc:266:slice$1185 ($sdff) from module i2c_top (D = $flatten\u_rx.$procmux$634_Y, Q = \u_rx.state).
+Adding SRST signal on $flatten\u_rx.$procdff$958 ($dff) from module i2c_top (D = $flatten\u_rx.$procmux$647_Y, Q = \u_rx.nack, rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$1209 ($sdff) from module i2c_top (D = \u_rx.nack_r, Q = \u_rx.nack).
+Adding SRST signal on $flatten\u_rx.$procdff$957 ($dff) from module i2c_top (D = $flatten\u_rx.$procmux$685_Y, Q = \u_rx.sda_oe, rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$1215 ($sdff) from module i2c_top (D = $flatten\u_rx.$procmux$657_Y, Q = \u_rx.sda_oe).
+Adding SRST signal on $flatten\u_rx.$procdff$956 ($dff) from module i2c_top (D = $flatten\u_rx.$procmux$719_Y, Q = \u_rx.scl_oe, rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$1231 ($sdff) from module i2c_top (D = $flatten\u_rx.$procmux$698_Y, Q = \u_rx.scl_oe).
+Adding SRST signal on $flatten\u_clk.$procdff$977 ($dff) from module i2c_top (D = $flatten\u_clk.$add$../src/i2c_clk_gen.v:43$438_Y, Q = \u_clk.cnt, rval = 5'00000).
+Adding SRST signal on $flatten\u_clk.$procdff$976 ($dff) from module i2c_top (D = $flatten\u_clk.$procmux$925_Y, Q = \u_clk.qtick, rval = 1'0).
+
+5.12.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \i2c_top..
+Removed 57 unused cells and 57 unused wires.
+<suppressed ~58 debug messages>
+
+5.12.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module i2c_top.
+<suppressed ~14 debug messages>
+
+5.12.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+5.12.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \i2c_top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~17 debug messages>
+
+5.12.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \i2c_top.
+Performed a total of 0 changes.
+
+5.12.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\i2c_top'.
+<suppressed ~90 debug messages>
+Removed a total of 30 cells.
+
+5.12.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.12.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \i2c_top..
+Removed 0 unused cells and 30 unused wires.
+<suppressed ~1 debug messages>
+
+5.12.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module i2c_top.
+
+5.12.16. Rerunning OPT passes. (Maybe there is more to do..)
+
+5.12.17. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \i2c_top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~18 debug messages>
+
+5.12.18. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \i2c_top.
+Performed a total of 0 changes.
+
+5.12.19. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\i2c_top'.
+Removed a total of 0 cells.
+
+5.12.20. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.12.21. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \i2c_top..
+
+5.12.22. Executing OPT_EXPR pass (perform const folding).
+Optimizing module i2c_top.
+
+5.12.23. Finished OPT passes. (There is nothing left to do.)
+
+5.13. Executing WREDUCE pass (reducing word size of cells).
+Removed top 1 bits (of 3) from port B of cell i2c_top.$auto$opt_dff.cc:195:make_patterns_logic$1035 ($ne).
+Removed top 2 bits (of 4) from port B of cell i2c_top.$auto$opt_dff.cc:195:make_patterns_logic$1063 ($ne).
+Removed top 2 bits (of 5) from port B of cell i2c_top.$auto$opt_dff.cc:195:make_patterns_logic$1059 ($ne).
+Removed top 2 bits (of 4) from port B of cell i2c_top.$auto$opt_dff.cc:195:make_patterns_logic$1055 ($ne).
+Removed top 1 bits (of 2) from port B of cell i2c_top.$flatten\u_tx.$procmux$888_CMP0 ($eq).
+Removed top 1 bits (of 5) from port B of cell i2c_top.$auto$opt_dff.cc:195:make_patterns_logic$1132 ($ne).
+Removed top 2 bits (of 3) from port B of cell i2c_top.$auto$opt_dff.cc:195:make_patterns_logic$1134 ($ne).
+Removed top 2 bits (of 4) from port B of cell i2c_top.$auto$opt_dff.cc:195:make_patterns_logic$1136 ($ne).
+Removed top 1 bits (of 2) from port B of cell i2c_top.$auto$opt_dff.cc:195:make_patterns_logic$1138 ($ne).
+Removed top 3 bits (of 4) from port B of cell i2c_top.$auto$opt_dff.cc:195:make_patterns_logic$1147 ($ne).
+Removed top 2 bits (of 4) from port B of cell i2c_top.$auto$opt_dff.cc:195:make_patterns_logic$1149 ($ne).
+Removed top 1 bits (of 3) from mux cell i2c_top.$flatten\u_tx.$procmux$831 ($mux).
+Removed top 2 bits (of 4) from port B of cell i2c_top.$auto$opt_dff.cc:195:make_patterns_logic$1151 ($ne).
+Removed top 2 bits (of 3) from port B of cell i2c_top.$flatten\u_tx.$procmux$806_CMP0 ($eq).
+Removed top 1 bits (of 2) from port B of cell i2c_top.$auto$opt_dff.cc:195:make_patterns_logic$1162 ($ne).
+Removed top 1 bits (of 2) from port B of cell i2c_top.$auto$opt_dff.cc:195:make_patterns_logic$1164 ($ne).
+Removed top 1 bits (of 3) from port B of cell i2c_top.$auto$opt_dff.cc:195:make_patterns_logic$1166 ($ne).
+Removed top 1 bits (of 3) from port B of cell i2c_top.$flatten\u_tx.$eq$../src/i2c_master_tx.v:118$15 ($eq).
+Removed top 1 bits (of 3) from port B of cell i2c_top.$flatten\u_tx.$eq$../src/i2c_master_tx.v:102$12 ($eq).
+Removed top 1 bits (of 2) from port B of cell i2c_top.$auto$opt_dff.cc:195:make_patterns_logic$1033 ($ne).
+Removed top 1 bits (of 2) from port B of cell i2c_top.$auto$opt_dff.cc:195:make_patterns_logic$1029 ($ne).
+Removed top 1 bits (of 2) from port B of cell i2c_top.$auto$opt_dff.cc:195:make_patterns_logic$1027 ($ne).
+Removed top 1 bits (of 2) from port B of cell i2c_top.$auto$opt_dff.cc:195:make_patterns_logic$1018 ($ne).
+Removed top 2 bits (of 5) from port B of cell i2c_top.$auto$opt_dff.cc:195:make_patterns_logic$1016 ($ne).
+Removed top 2 bits (of 4) from port B of cell i2c_top.$auto$opt_dff.cc:195:make_patterns_logic$1014 ($ne).
+Removed top 2 bits (of 4) from port B of cell i2c_top.$auto$opt_dff.cc:195:make_patterns_logic$1012 ($ne).
+Removed top 3 bits (of 4) from port B of cell i2c_top.$auto$opt_dff.cc:195:make_patterns_logic$1010 ($ne).
+Removed top 2 bits (of 4) from port B of cell i2c_top.$auto$opt_dff.cc:195:make_patterns_logic$994 ($ne).
+Removed top 2 bits (of 3) from port B of cell i2c_top.$auto$opt_dff.cc:195:make_patterns_logic$992 ($ne).
+Removed top 1 bits (of 5) from port B of cell i2c_top.$auto$opt_dff.cc:195:make_patterns_logic$990 ($ne).
+Removed top 1 bits (of 3) from port B of cell i2c_top.$auto$opt_dff.cc:195:make_patterns_logic$1236 ($ne).
+Removed top 1 bits (of 2) from port B of cell i2c_top.$flatten\u_rx.$procmux$683_CMP0 ($eq).
+Removed top 2 bits (of 4) from port B of cell i2c_top.$auto$opt_dff.cc:195:make_patterns_logic$1190 ($ne).
+Removed top 2 bits (of 4) from port B of cell i2c_top.$auto$opt_dff.cc:195:make_patterns_logic$1192 ($ne).
+Removed top 2 bits (of 5) from port B of cell i2c_top.$auto$opt_dff.cc:195:make_patterns_logic$1196 ($ne).
+Removed top 2 bits (of 4) from port B of cell i2c_top.$auto$opt_dff.cc:195:make_patterns_logic$1198 ($ne).
+Removed top 2 bits (of 5) from port B of cell i2c_top.$auto$opt_dff.cc:195:make_patterns_logic$1200 ($ne).
+Removed top 2 bits (of 4) from port B of cell i2c_top.$auto$opt_dff.cc:195:make_patterns_logic$1202 ($ne).
+Removed top 2 bits (of 4) from port B of cell i2c_top.$auto$opt_dff.cc:195:make_patterns_logic$1204 ($ne).
+Removed top 1 bits (of 3) from mux cell i2c_top.$flatten\u_rx.$procmux$615 ($mux).
+Removed top 2 bits (of 3) from port B of cell i2c_top.$flatten\u_rx.$procmux$581_CMP0 ($eq).
+Removed top 1 bits (of 3) from port B of cell i2c_top.$flatten\u_rx.$procmux$546_CMP0 ($eq).
+Removed top 1 bits (of 3) from port B of cell i2c_top.$flatten\u_rx.$procmux$525_CMP0 ($eq).
+Removed top 1 bits (of 2) from port B of cell i2c_top.$auto$opt_dff.cc:195:make_patterns_logic$1168 ($ne).
+Removed top 1 bits (of 3) from wire i2c_top.$flatten\u_rx.$procmux$615_Y.
+Removed top 1 bits (of 3) from wire i2c_top.$flatten\u_rx.$procmux$617_Y.
+Removed top 1 bits (of 3) from wire i2c_top.$flatten\u_rx.$procmux$621_Y.
+Removed top 1 bits (of 3) from wire i2c_top.$flatten\u_tx.$procmux$831_Y.
+
+5.14. Executing PEEPOPT pass (run peephole optimizers).
+
+5.15. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \i2c_top..
+Removed 0 unused cells and 4 unused wires.
+<suppressed ~1 debug messages>
+
+5.16. Executing SHARE pass (SAT-based resource sharing).
+
+5.17. Executing TECHMAP pass (map to technology primitives).
+
+5.17.1. Executing Verilog-2005 frontend: /usr/bin/../share/yosys/cmp2lut.v
+Parsing Verilog input from `/usr/bin/../share/yosys/cmp2lut.v' to AST representation.
+Generating RTLIL representation for module `\_90_lut_cmp_'.
+Successfully finished Verilog frontend.
+
+5.17.2. Continuing TECHMAP pass.
+No more expansions possible.
+<suppressed ~6 debug messages>
+
+5.18. Executing OPT_EXPR pass (perform const folding).
+Optimizing module i2c_top.
+
+5.19. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \i2c_top..
+
+5.20. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module i2c_top:
+  creating $macc model for $flatten\u_clk.$add$../src/i2c_clk_gen.v:43$438 ($add).
+  creating $macc model for $flatten\u_rx.$add$../src/i2c_master_rx.v:75$30 ($add).
+  creating $macc model for $flatten\u_rx.$sub$../src/i2c_master_rx.v:102$33 ($sub).
+  creating $macc model for $flatten\u_tx.$add$../src/i2c_master_tx.v:77$9 ($add).
+  creating $macc model for $flatten\u_tx.$sub$../src/i2c_master_tx.v:104$14 ($sub).
+  creating $alu model for $macc $flatten\u_tx.$sub$../src/i2c_master_tx.v:104$14.
+  creating $alu model for $macc $flatten\u_tx.$add$../src/i2c_master_tx.v:77$9.
+  creating $alu model for $macc $flatten\u_rx.$sub$../src/i2c_master_rx.v:102$33.
+  creating $alu model for $macc $flatten\u_rx.$add$../src/i2c_master_rx.v:75$30.
+  creating $alu model for $macc $flatten\u_clk.$add$../src/i2c_clk_gen.v:43$438.
+  creating $alu cell for $flatten\u_clk.$add$../src/i2c_clk_gen.v:43$438: $auto$alumacc.cc:485:replace_alu$1254
+  creating $alu cell for $flatten\u_rx.$add$../src/i2c_master_rx.v:75$30: $auto$alumacc.cc:485:replace_alu$1257
+  creating $alu cell for $flatten\u_rx.$sub$../src/i2c_master_rx.v:102$33: $auto$alumacc.cc:485:replace_alu$1260
+  creating $alu cell for $flatten\u_tx.$add$../src/i2c_master_tx.v:77$9: $auto$alumacc.cc:485:replace_alu$1263
+  creating $alu cell for $flatten\u_tx.$sub$../src/i2c_master_tx.v:104$14: $auto$alumacc.cc:485:replace_alu$1266
+  created 5 $alu and 0 $macc cells.
+
+5.21. Executing OPT pass (performing simple optimizations).
+
+5.21.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module i2c_top.
+
+5.21.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\i2c_top'.
+Removed a total of 0 cells.
+
+5.21.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \i2c_top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~18 debug messages>
+
+5.21.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \i2c_top.
+Performed a total of 0 changes.
+
+5.21.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\i2c_top'.
+Removed a total of 0 cells.
+
+5.21.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.21.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \i2c_top..
+
+5.21.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module i2c_top.
+
+5.21.9. Finished OPT passes. (There is nothing left to do.)
+
+5.22. Executing MEMORY pass.
+
+5.22.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+5.22.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+5.22.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+5.22.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+5.22.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+5.22.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \i2c_top..
+
+5.22.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+5.22.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+5.22.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \i2c_top..
+
+5.22.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+5.23. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \i2c_top..
+
+5.24. Executing MEMORY_LIBMAP pass (mapping memories to cells).
+
+5.25. Executing TECHMAP pass (map to technology primitives).
+
+5.25.1. Executing Verilog-2005 frontend: /usr/bin/../share/yosys/ice40/brams_map.v
+Parsing Verilog input from `/usr/bin/../share/yosys/ice40/brams_map.v' to AST representation.
+Generating RTLIL representation for module `\$__ICE40_RAM4K_'.
+Successfully finished Verilog frontend.
+
+5.25.2. Executing Verilog-2005 frontend: /usr/bin/../share/yosys/ice40/spram_map.v
+Parsing Verilog input from `/usr/bin/../share/yosys/ice40/spram_map.v' to AST representation.
+Generating RTLIL representation for module `\$__ICE40_SPRAM_'.
+Successfully finished Verilog frontend.
+
+5.25.3. Continuing TECHMAP pass.
+No more expansions possible.
+<suppressed ~4 debug messages>
+
+5.26. Executing ICE40_BRAMINIT pass.
+
+5.27. Executing OPT pass (performing simple optimizations).
+
+5.27.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module i2c_top.
+<suppressed ~73 debug messages>
+
+5.27.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\i2c_top'.
+Removed a total of 0 cells.
+
+5.27.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.27.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \i2c_top..
+Removed 0 unused cells and 63 unused wires.
+<suppressed ~1 debug messages>
+
+5.27.5. Finished fast OPT passes.
+
+5.28. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+5.29. Executing OPT pass (performing simple optimizations).
+
+5.29.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module i2c_top.
+
+5.29.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\i2c_top'.
+Removed a total of 0 cells.
+
+5.29.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \i2c_top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~15 debug messages>
+
+5.29.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \i2c_top.
+    Consolidated identical input bits for $mux cell $flatten\u_rx.$procmux$542:
+      Old ports: A={ \u_rx.shreg [6:0] 1'0 }, B={ \u_rx.shreg [6:0] \sda }, Y=$flatten\u_rx.$procmux$542_Y
+      New ports: A=1'0, B=\sda, Y=$flatten\u_rx.$procmux$542_Y [0]
+      New connections: $flatten\u_rx.$procmux$542_Y [7:1] = \u_rx.shreg [6:0]
+    New ctrl vector for $pmux cell $flatten\u_rx.$procmux$565: $auto$opt_reduce.cc:134:opt_pmux$979
+    New ctrl vector for $pmux cell $flatten\u_rx.$procmux$603: { $flatten\u_rx.$procmux$581_CMP $flatten\u_rx.$procmux$546_CMP $flatten\u_rx.$procmux$525_CMP $flatten\u_rx.$procmux$543_CMP $flatten\u_rx.$procmux$607_CMP }
+    Consolidated identical input bits for $mux cell $flatten\u_rx.$procmux$615:
+      Old ports: A=2'10, B=2'00, Y=$auto$wreduce.cc:461:run$1249 [1:0]
+      New ports: A=1'1, B=1'0, Y=$auto$wreduce.cc:461:run$1249 [1]
+      New connections: $auto$wreduce.cc:461:run$1249 [0] = 1'0
+    New ctrl vector for $pmux cell $flatten\u_tx.$procmux$796: $flatten\u_tx.$procmux$778_CTRL
+    New ctrl vector for $pmux cell $flatten\u_tx.$procmux$828: { $flatten\u_tx.$procmux$806_CMP $flatten\u_tx.$procmux$778_CTRL $flatten\u_tx.$procmux$748_CTRL }
+    Consolidated identical input bits for $mux cell $flatten\u_tx.$procmux$831:
+      Old ports: A=2'10, B=2'00, Y=$auto$wreduce.cc:461:run$1252 [1:0]
+      New ports: A=1'1, B=1'0, Y=$auto$wreduce.cc:461:run$1252 [1]
+      New connections: $auto$wreduce.cc:461:run$1252 [0] = 1'0
+    Consolidated identical input bits for $mux cell $flatten\u_tx.$ternary$../src/i2c_master_tx.v:102$13:
+      Old ports: A=3'101, B=3'011, Y=$flatten\u_tx.$procmux$837_Y
+      New ports: A=2'10, B=2'01, Y=$flatten\u_tx.$procmux$837_Y [2:1]
+      New connections: $flatten\u_tx.$procmux$837_Y [0] = 1'1
+  Optimizing cells in module \i2c_top.
+Performed a total of 8 changes.
+
+5.29.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\i2c_top'.
+Removed a total of 0 cells.
+
+5.29.6. Executing OPT_DFF pass (perform DFF optimizations).
+Adding SRST signal on $auto$ff.cc:266:slice$1158 ($dffe) from module i2c_top (D = $flatten\u_rx.$procmux$561_Y, Q = \u_rx.bit_idx, rval = 3'111).
+Adding SRST signal on $auto$ff.cc:266:slice$1143 ($dffe) from module i2c_top (D = $flatten\u_rx.$procmux$542_Y [0], Q = \u_rx.shreg [0], rval = 1'1).
+Adding SRST signal on $auto$ff.cc:266:slice$1023 ($dffe) from module i2c_top (D = $flatten\u_tx.$procmux$799_Y, Q = \u_tx.bit_idx, rval = 3'111).
+Adding SRST signal on $auto$ff.cc:266:slice$1006 ($dffe) from module i2c_top (D = \u_tx.data_r [0], Q = \u_tx.shreg [0], rval = 1'0).
+
+5.29.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \i2c_top..
+Removed 2 unused cells and 2 unused wires.
+<suppressed ~3 debug messages>
+
+5.29.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module i2c_top.
+
+5.29.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+5.29.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \i2c_top..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~14 debug messages>
+
+5.29.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \i2c_top.
+Performed a total of 0 changes.
+
+5.29.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\i2c_top'.
+Removed a total of 0 cells.
+
+5.29.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.29.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \i2c_top..
+
+5.29.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module i2c_top.
+
+5.29.16. Finished OPT passes. (There is nothing left to do.)
+
+5.30. Executing ICE40_WRAPCARRY pass (wrap carries).
+
+5.31. Executing TECHMAP pass (map to technology primitives).
+
+5.31.1. Executing Verilog-2005 frontend: /usr/bin/../share/yosys/techmap.v
+Parsing Verilog input from `/usr/bin/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `\$__div_mod_u'.
+Generating RTLIL representation for module `\$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `\$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_pmux'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Successfully finished Verilog frontend.
+
+5.31.2. Executing Verilog-2005 frontend: /usr/bin/../share/yosys/ice40/arith_map.v
+Parsing Verilog input from `/usr/bin/../share/yosys/ice40/arith_map.v' to AST representation.
+Generating RTLIL representation for module `\_80_ice40_alu'.
+Successfully finished Verilog frontend.
+
+5.31.3. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $not.
+Using extmapper simplemap for cells of type $ne.
+Using extmapper simplemap for cells of type $and.
+Using extmapper simplemap for cells of type $or.
+Using extmapper simplemap for cells of type $tribuf.
+Using extmapper simplemap for cells of type $sdff.
+Using template $paramod$175e67c02b86e96b1288b9dc100122520d7240d8\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $eq.
+Using extmapper simplemap for cells of type $reduce_bool.
+Using extmapper simplemap for cells of type $reduce_or.
+Using extmapper simplemap for cells of type $reduce_and.
+Using template $paramod$672a140277c71df8314410f22acc08d55222c3c7\_80_ice40_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $dffe.
+Using extmapper simplemap for cells of type $sdffce.
+Using extmapper simplemap for cells of type $sdffe.
+Using template $paramod$c5c783b17ab1d780abfad8cfe6563a0a7b47a3b0\_90_pmux for cells of type $pmux.
+Using template $paramod$d629d85c8826a74239b9178d1930215a43b0ceb0\_90_pmux for cells of type $pmux.
+Using extmapper simplemap for cells of type $logic_not.
+Using extmapper simplemap for cells of type $mux.
+Using template $paramod$85df5dc01c7df96a7d8e5f1fdf76ce9ac452af63\_90_pmux for cells of type $pmux.
+Using extmapper simplemap for cells of type $logic_and.
+Using template $paramod$b8c0a997bce700f23568a5ada79cc6781d1f5ca0\_80_ice40_alu for cells of type $alu.
+Using template $paramod$56f7ce6d87f8add68ca646dc02d7695a3189f8e5\_90_pmux for cells of type $pmux.
+Using extmapper simplemap for cells of type $pos.
+Using extmapper simplemap for cells of type $xor.
+Using template $paramod\_90_lcu\WIDTH=32'00000000000000000000000000000010 for cells of type $lcu.
+No more expansions possible.
+<suppressed ~574 debug messages>
+
+5.32. Executing OPT pass (performing simple optimizations).
+
+5.32.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module i2c_top.
+<suppressed ~374 debug messages>
+
+5.32.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\i2c_top'.
+<suppressed ~324 debug messages>
+Removed a total of 108 cells.
+
+5.32.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.32.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \i2c_top..
+Removed 10 unused cells and 515 unused wires.
+<suppressed ~11 debug messages>
+
+5.32.5. Finished fast OPT passes.
+
+5.33. Executing ICE40_OPT pass (performing simple optimizations).
+
+5.33.1. Running ICE40 specific optimizations.
+Optimized $__ICE40_CARRY_WRAPPER cell back to logic (without SB_CARRY) i2c_top.$auto$alumacc.cc:485:replace_alu$1254.slice[0].carry: CO=\u_clk.cnt [0]
+Optimized $__ICE40_CARRY_WRAPPER cell back to logic (without SB_CARRY) i2c_top.$auto$alumacc.cc:485:replace_alu$1260.slice[0].carry: CO=\u_rx.bit_idx [0]
+Optimized $__ICE40_CARRY_WRAPPER cell back to logic (without SB_CARRY) i2c_top.$auto$alumacc.cc:485:replace_alu$1266.slice[0].carry: CO=\u_tx.bit_idx [0]
+
+5.33.2. Executing OPT_EXPR pass (perform const folding).
+Optimizing module i2c_top.
+
+5.33.3. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\i2c_top'.
+Removed a total of 0 cells.
+
+5.33.4. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.33.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \i2c_top..
+
+5.33.6. Rerunning OPT passes. (Removed registers in this run.)
+
+5.33.7. Running ICE40 specific optimizations.
+
+5.33.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module i2c_top.
+
+5.33.9. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\i2c_top'.
+Removed a total of 0 cells.
+
+5.33.10. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.33.11. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \i2c_top..
+
+5.33.12. Finished OPT passes. (There is nothing left to do.)
+
+5.34. Executing DFFLEGALIZE pass (convert FFs to types supported by the target).
+
+5.35. Executing TECHMAP pass (map to technology primitives).
+
+5.35.1. Executing Verilog-2005 frontend: /usr/bin/../share/yosys/ice40/ff_map.v
+Parsing Verilog input from `/usr/bin/../share/yosys/ice40/ff_map.v' to AST representation.
+Generating RTLIL representation for module `\$_DFF_N_'.
+Generating RTLIL representation for module `\$_DFF_P_'.
+Generating RTLIL representation for module `\$_DFFE_NP_'.
+Generating RTLIL representation for module `\$_DFFE_PP_'.
+Generating RTLIL representation for module `\$_DFF_NP0_'.
+Generating RTLIL representation for module `\$_DFF_NP1_'.
+Generating RTLIL representation for module `\$_DFF_PP0_'.
+Generating RTLIL representation for module `\$_DFF_PP1_'.
+Generating RTLIL representation for module `\$_DFFE_NP0P_'.
+Generating RTLIL representation for module `\$_DFFE_NP1P_'.
+Generating RTLIL representation for module `\$_DFFE_PP0P_'.
+Generating RTLIL representation for module `\$_DFFE_PP1P_'.
+Generating RTLIL representation for module `\$_SDFF_NP0_'.
+Generating RTLIL representation for module `\$_SDFF_NP1_'.
+Generating RTLIL representation for module `\$_SDFF_PP0_'.
+Generating RTLIL representation for module `\$_SDFF_PP1_'.
+Generating RTLIL representation for module `\$_SDFFCE_NP0P_'.
+Generating RTLIL representation for module `\$_SDFFCE_NP1P_'.
+Generating RTLIL representation for module `\$_SDFFCE_PP0P_'.
+Generating RTLIL representation for module `\$_SDFFCE_PP1P_'.
+Successfully finished Verilog frontend.
+
+5.35.2. Continuing TECHMAP pass.
+Using template \$_SDFFCE_PP0P_ for cells of type $_SDFFCE_PP0P_.
+Using template \$_DFFE_PP_ for cells of type $_DFFE_PP_.
+Using template \$_SDFF_PP0_ for cells of type $_SDFF_PP0_.
+Using template \$_SDFFCE_PP1P_ for cells of type $_SDFFCE_PP1P_.
+No more expansions possible.
+<suppressed ~86 debug messages>
+
+5.36. Executing OPT_EXPR pass (perform const folding).
+Optimizing module i2c_top.
+
+5.37. Executing SIMPLEMAP pass (map simple cells to gate primitives).
+Mapping i2c_top.$auto$alumacc.cc:485:replace_alu$1260.slice[0].carry ($lut).
+Mapping i2c_top.$auto$alumacc.cc:485:replace_alu$1266.slice[0].carry ($lut).
+Mapping i2c_top.$auto$alumacc.cc:485:replace_alu$1254.slice[0].carry ($lut).
+
+5.38. Executing ICE40_OPT pass (performing simple optimizations).
+
+5.38.1. Running ICE40 specific optimizations.
+
+5.38.2. Executing OPT_EXPR pass (perform const folding).
+Optimizing module i2c_top.
+<suppressed ~62 debug messages>
+
+5.38.3. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\i2c_top'.
+<suppressed ~81 debug messages>
+Removed a total of 27 cells.
+
+5.38.4. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.38.5. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \i2c_top..
+Removed 0 unused cells and 388 unused wires.
+<suppressed ~1 debug messages>
+
+5.38.6. Rerunning OPT passes. (Removed registers in this run.)
+
+5.38.7. Running ICE40 specific optimizations.
+
+5.38.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module i2c_top.
+
+5.38.9. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\i2c_top'.
+Removed a total of 0 cells.
+
+5.38.10. Executing OPT_DFF pass (perform DFF optimizations).
+
+5.38.11. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \i2c_top..
+
+5.38.12. Finished OPT passes. (There is nothing left to do.)
+
+5.39. Executing TECHMAP pass (map to technology primitives).
+
+5.39.1. Executing Verilog-2005 frontend: /usr/bin/../share/yosys/ice40/latches_map.v
+Parsing Verilog input from `/usr/bin/../share/yosys/ice40/latches_map.v' to AST representation.
+Generating RTLIL representation for module `\$_DLATCH_N_'.
+Generating RTLIL representation for module `\$_DLATCH_P_'.
+Successfully finished Verilog frontend.
+
+5.39.2. Continuing TECHMAP pass.
+No more expansions possible.
+<suppressed ~4 debug messages>
+
+5.40. Executing ABC pass (technology mapping using ABC).
+
+5.40.1. Extracting gate netlist of module `\i2c_top' to `<abc-temp-dir>/input.blif'..
+Extracted 395 gates and 465 wires to a netlist network with 68 inputs and 76 outputs.
+
+5.40.1.1. Executing ABC.
+Running ABC command: "<yosys-exe-dir>/yosys-abc" -s -f <abc-temp-dir>/abc.script 2>&1
+ABC: ABC command line: "source <abc-temp-dir>/abc.script".
+ABC: 
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_lut <abc-temp-dir>/lutdefs.txt 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + dch -f 
+ABC: + if 
+ABC: + mfs2 
+ABC: + lutpack -S 1 
+ABC: + dress <abc-temp-dir>/input.blif 
+ABC: Total number of equiv classes                =     105.
+ABC: Participating nodes from both networks       =     242.
+ABC: Participating nodes from the first network   =     105. (  78.95 % of nodes)
+ABC: Participating nodes from the second network  =     137. ( 103.01 % of nodes)
+ABC: Node pairs (any polarity)                    =     105. (  78.95 % of names can be moved)
+ABC: Node pairs (same polarity)                   =      92. (  69.17 % of names can be moved)
+ABC: Total runtime =     0.02 sec
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+5.40.1.2. Re-integrating ABC results.
+ABC RESULTS:              $lut cells:      132
+ABC RESULTS:        internal signals:      321
+ABC RESULTS:           input signals:       68
+ABC RESULTS:          output signals:       76
+Removing temp directory.
+
+5.41. Executing ICE40_WRAPCARRY pass (wrap carries).
+
+5.42. Executing TECHMAP pass (map to technology primitives).
+
+5.42.1. Executing Verilog-2005 frontend: /usr/bin/../share/yosys/ice40/ff_map.v
+Parsing Verilog input from `/usr/bin/../share/yosys/ice40/ff_map.v' to AST representation.
+Generating RTLIL representation for module `\$_DFF_N_'.
+Generating RTLIL representation for module `\$_DFF_P_'.
+Generating RTLIL representation for module `\$_DFFE_NP_'.
+Generating RTLIL representation for module `\$_DFFE_PP_'.
+Generating RTLIL representation for module `\$_DFF_NP0_'.
+Generating RTLIL representation for module `\$_DFF_NP1_'.
+Generating RTLIL representation for module `\$_DFF_PP0_'.
+Generating RTLIL representation for module `\$_DFF_PP1_'.
+Generating RTLIL representation for module `\$_DFFE_NP0P_'.
+Generating RTLIL representation for module `\$_DFFE_NP1P_'.
+Generating RTLIL representation for module `\$_DFFE_PP0P_'.
+Generating RTLIL representation for module `\$_DFFE_PP1P_'.
+Generating RTLIL representation for module `\$_SDFF_NP0_'.
+Generating RTLIL representation for module `\$_SDFF_NP1_'.
+Generating RTLIL representation for module `\$_SDFF_PP0_'.
+Generating RTLIL representation for module `\$_SDFF_PP1_'.
+Generating RTLIL representation for module `\$_SDFFCE_NP0P_'.
+Generating RTLIL representation for module `\$_SDFFCE_NP1P_'.
+Generating RTLIL representation for module `\$_SDFFCE_PP0P_'.
+Generating RTLIL representation for module `\$_SDFFCE_PP1P_'.
+Successfully finished Verilog frontend.
+
+5.42.2. Continuing TECHMAP pass.
+No more expansions possible.
+<suppressed ~22 debug messages>
+Removed 3 unused cells and 375 unused wires.
+
+5.43. Executing OPT_LUT pass (optimize LUTs).
+Discovering LUTs.
+Number of LUTs:      140
+  1-LUT               13
+  2-LUT               31
+  3-LUT               67
+  4-LUT               29
+  with \SB_CARRY    (#0)    5
+  with \SB_CARRY    (#1)    5
+
+Eliminating LUTs.
+Number of LUTs:      140
+  1-LUT               13
+  2-LUT               31
+  3-LUT               67
+  4-LUT               29
+  with \SB_CARRY    (#0)    5
+  with \SB_CARRY    (#1)    5
+
+Combining LUTs.
+Number of LUTs:      134
+  1-LUT                7
+  2-LUT               31
+  3-LUT               67
+  4-LUT               29
+  with \SB_CARRY    (#0)    5
+  with \SB_CARRY    (#1)    5
+
+Eliminated 0 LUTs.
+Combined 6 LUTs.
+<suppressed ~592 debug messages>
+
+5.44. Executing TECHMAP pass (map to technology primitives).
+
+5.44.1. Executing Verilog-2005 frontend: /usr/bin/../share/yosys/ice40/cells_map.v
+Parsing Verilog input from `/usr/bin/../share/yosys/ice40/cells_map.v' to AST representation.
+Generating RTLIL representation for module `\$lut'.
+Successfully finished Verilog frontend.
+
+5.44.2. Continuing TECHMAP pass.
+Using template $paramod$fd904e9e35cfd343a9df248824bd3f1408724879\$lut for cells of type $lut.
+Using template $paramod\$lut\WIDTH=32'00000000000000000000000000000010\LUT=4'1000 for cells of type $lut.
+Using template $paramod$6b0849254d6c87461fb93e37cc18f089f61eb912\$lut for cells of type $lut.
+Using template $paramod\$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'00010000 for cells of type $lut.
+Using template $paramod$6d6beead1425af15cf78b27fd9b11b41b5d4bce8\$lut for cells of type $lut.
+Using template $paramod\$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'11101011 for cells of type $lut.
+Using template $paramod$fd1e68d43235621014e35437b4508a97628b7e8f\$lut for cells of type $lut.
+Using template $paramod\$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'10011111 for cells of type $lut.
+Using template $paramod\$lut\WIDTH=32'00000000000000000000000000000010\LUT=4'0001 for cells of type $lut.
+Using template $paramod$b93d1ea7a612a32c185108f67a153d44ffb9aac2\$lut for cells of type $lut.
+Using template $paramod\$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'11111110 for cells of type $lut.
+Using template $paramod\$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'00000001 for cells of type $lut.
+Using template $paramod$e0bde73e598487237493c8a43ca52c95a3727354\$lut for cells of type $lut.
+Using template $paramod\$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'11111000 for cells of type $lut.
+Using template $paramod\$lut\WIDTH=32'00000000000000000000000000000001\LUT=2'01 for cells of type $lut.
+Using template $paramod$4282def8dbd6df3d1248ad282c629bee684502c2\$lut for cells of type $lut.
+Using template $paramod$85b779ce5ab505dbf25e5e046fb43ca2b76b878b\$lut for cells of type $lut.
+Using template $paramod\$lut\WIDTH=32'00000000000000000000000000000010\LUT=4'0100 for cells of type $lut.
+Using template $paramod\$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'10110000 for cells of type $lut.
+Using template $paramod\$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'01000000 for cells of type $lut.
+Using template $paramod$7e7a45ecf908ab2677a0acafe509793e4d416d67\$lut for cells of type $lut.
+Using template $paramod\$lut\WIDTH=32'00000000000000000000000000000010\LUT=4'0111 for cells of type $lut.
+Using template $paramod\$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'01100000 for cells of type $lut.
+Using template $paramod$a4df2b5be2b644499880e088a11556935f22b401\$lut for cells of type $lut.
+Using template $paramod\$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'10000000 for cells of type $lut.
+Using template $paramod\$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'10000001 for cells of type $lut.
+Using template $paramod\$lut\WIDTH=32'00000000000000000000000000000010\LUT=4'1110 for cells of type $lut.
+Using template $paramod\$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'11100000 for cells of type $lut.
+Using template $paramod$b38f14cbf649de888742c8d9c245315a16ac4233\$lut for cells of type $lut.
+Using template $paramod$59681203db82a38bef7f7f25c17140f4f0a431e3\$lut for cells of type $lut.
+Using template $paramod\$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'00110101 for cells of type $lut.
+Using template $paramod\$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'00101100 for cells of type $lut.
+Using template $paramod\$lut\WIDTH=32'00000000000000000000000000000010\LUT=4'1001 for cells of type $lut.
+Using template $paramod\$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'00111010 for cells of type $lut.
+Using template $paramod\$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'11010000 for cells of type $lut.
+Using template $paramod\$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'01110000 for cells of type $lut.
+Using template $paramod$d4fae2c0d9ad2966369cd4e39b81c71bcd1327c9\$lut for cells of type $lut.
+Using template $paramod\$lut\WIDTH=32'00000000000000000000000000000010\LUT=4'1011 for cells of type $lut.
+Using template $paramod$1843b3c15f2447d117e2d5de9b00f791ef5f9fa3\$lut for cells of type $lut.
+Using template $paramod$e5759512db67494ff77fbdfc66dff4006376568f\$lut for cells of type $lut.
+Using template $paramod\$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'11001010 for cells of type $lut.
+Using template $paramod$a642d9cfd5ba13532c60b90e27156eef10bdd135\$lut for cells of type $lut.
+Using template $paramod\$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'00011111 for cells of type $lut.
+Using template $paramod\$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'00010100 for cells of type $lut.
+Using template $paramod$0da89fa1e5b0cbf2818af4750b7901998afde9c3\$lut for cells of type $lut.
+Using template $paramod$6e238df02989b317f10820a22773676e71120644\$lut for cells of type $lut.
+Using template $paramod$a20b0c093af372402eecf32644de5f0208303079\$lut for cells of type $lut.
+Using template $paramod$8b7621b61235adbb9598d092119e1814ce838d4a\$lut for cells of type $lut.
+Using template $paramod$53a931967d4390280138fe919abce921b83af282\$lut for cells of type $lut.
+Using template $paramod$c227f721a44fefdada39f6c9acbbd79680d6e12a\$lut for cells of type $lut.
+Using template $paramod$bb4fff1cc3b827238aa40993cafede1c5beecbe3\$lut for cells of type $lut.
+Using template $paramod$7c83cdd3fab11059b2f4d686e682542bd63a212c\$lut for cells of type $lut.
+Using template $paramod\$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'00000111 for cells of type $lut.
+Using template $paramod$cbfd30b70b4f0ac8dd1d3ed758215fbf49783a3b\$lut for cells of type $lut.
+Using template $paramod\$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'01001111 for cells of type $lut.
+Using template $paramod$272652f6c6fbe9a75eff76e45cc7e2788835518b\$lut for cells of type $lut.
+Using template $paramod$b431bfd938e35871dd0b7668e1503c7e8b9d491c\$lut for cells of type $lut.
+Using template $paramod\$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'11110100 for cells of type $lut.
+Using template $paramod\$lut\WIDTH=32'00000000000000000000000000000011\LUT=8'01000011 for cells of type $lut.
+Using template $paramod$9c6e6a10ea00e5b0682f6243b802d7839a398197\$lut for cells of type $lut.
+No more expansions possible.
+<suppressed ~917 debug messages>
+Removed 0 unused cells and 288 unused wires.
+
+5.45. Executing AUTONAME pass.
+Renamed 1390 objects in module i2c_top (23 iterations).
+<suppressed ~317 debug messages>
+
+5.46. Executing HIERARCHY pass (managing design hierarchy).
+
+5.46.1. Analyzing design hierarchy..
+Top module:  \i2c_top
+
+5.46.2. Analyzing design hierarchy..
+Top module:  \i2c_top
+Removed 0 unused modules.
+
+5.47. Printing statistics.
+
+=== i2c_top ===
+
+   Number of wires:                171
+   Number of wire bits:            376
+   Number of public wires:         171
+   Number of public wire bits:     376
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                205
+     $_TBUF_                         2
+     SB_CARRY                        5
+     SB_DFFE                        24
+     SB_DFFESR                      31
+     SB_DFFESS                       1
+     SB_DFFSR                        8
+     SB_LUT4                       134
+
+5.48. Executing CHECK pass (checking for obvious problems).
+Checking module i2c_top...
+Found and reported 0 problems.
+
+5.49. Executing JSON backend.
+
+6. Printing statistics.
+
+=== i2c_top ===
+
+   Number of wires:                171
+   Number of wire bits:            376
+   Number of public wires:         171
+   Number of public wire bits:     376
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                205
+     $_TBUF_                         2
+     SB_CARRY                        5
+     SB_DFFE                        24
+     SB_DFFESR                      31
+     SB_DFFESS                       1
+     SB_DFFSR                        8
+     SB_LUT4                       134
+
+Warnings: 2 unique messages, 2 total
+End of script. Logfile hash: 8f62956b3f, CPU: user 0.99s system 0.01s, MEM: 23.25 MB peak
+Yosys 0.33 (git sha1 2584903a060)
+Time spent: 34% 16x read_verilog (0 sec), 14% 25x opt_expr (0 sec), ...

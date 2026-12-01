@@ -1,0 +1,212 @@
+Warning: No PCF file specified; IO pins will be placed automatically
+
+Info: Packing constants..
+Info: Packing IOs..
+Info: Packing LUT-FFs..
+Info:       95 LCs used as LUT4 only
+Info:       39 LCs used as LUT4 and DFF
+Info: Packing non-LUT FFs..
+Info:       25 LCs used as DFF only
+Info: Packing carries..
+Info:        1 LCs used as CARRY only
+Info: Packing indirect carry+LUT pairs...
+Info:        0 LUTs merged into carry LCs
+Info: Packing RAMs..
+Info: Placing PLLs..
+Info: Packing special functions..
+Info: Packing PLLs..
+Info: Promoting globals..
+Info: promoting clk$SB_IO_IN (fanout 64)
+Info: promoting rst$SB_IO_IN [reset] (fanout 21)
+Info: Constraining chains...
+Info:        3 LCs used to legalise carry chains.
+Info: Checksum: 0x22a4b750
+
+Info: Annotating ports with timing budgets for target frequency 24.00 MHz
+Info: Checksum: 0xe01dc9c6
+
+Info: Device utilisation:
+Info: 	         ICESTORM_LC:   165/ 7680     2%
+Info: 	        ICESTORM_RAM:     0/   32     0%
+Info: 	               SB_IO:    33/  256    12%
+Info: 	               SB_GB:     2/    8    25%
+Info: 	        ICESTORM_PLL:     0/    2     0%
+Info: 	         SB_WARMBOOT:     0/    1     0%
+
+Info: Placed 0 cells based on constraints.
+Info: Creating initial analytic placement for 159 cells, random placement wirelen = 5678.
+Info:     at initial placer iter 0, wirelen = 820
+Info:     at initial placer iter 1, wirelen = 839
+Info:     at initial placer iter 2, wirelen = 837
+Info:     at initial placer iter 3, wirelen = 834
+Info: Running main analytical placer, max placement attempts per cell = 10000.
+Info:     at iteration #1, type ALL: wirelen solved = 835, spread = 1099, legal = 1239; time = 0.00s
+Info:     at iteration #2, type ALL: wirelen solved = 846, spread = 1129, legal = 1188; time = 0.00s
+Info:     at iteration #3, type ALL: wirelen solved = 891, spread = 1143, legal = 1219; time = 0.00s
+Info:     at iteration #4, type ALL: wirelen solved = 884, spread = 1106, legal = 1198; time = 0.00s
+Info:     at iteration #5, type ALL: wirelen solved = 907, spread = 1080, legal = 1155; time = 0.00s
+Info:     at iteration #6, type ALL: wirelen solved = 932, spread = 1097, legal = 1175; time = 0.00s
+Info:     at iteration #7, type ALL: wirelen solved = 934, spread = 1091, legal = 1236; time = 0.00s
+Info:     at iteration #8, type ALL: wirelen solved = 964, spread = 1102, legal = 1216; time = 0.00s
+Info:     at iteration #9, type ALL: wirelen solved = 977, spread = 1112, legal = 1219; time = 0.00s
+Info: HeAP Placer Time: 0.05s
+Info:   of which solving equations: 0.04s
+Info:   of which spreading cells: 0.00s
+Info:   of which strict legalisation: 0.00s
+
+Info: Running simulated annealing placer for refinement.
+Info:   at iteration #1: temp = 0.000000, timing cost = 37, wirelen = 1155
+Info:   at iteration #5: temp = 0.000000, timing cost = 44, wirelen = 847
+Info:   at iteration #10: temp = 0.000000, timing cost = 50, wirelen = 797
+Info:   at iteration #15: temp = 0.000000, timing cost = 79, wirelen = 789
+Info:   at iteration #20: temp = 0.000000, timing cost = 77, wirelen = 765
+Info:   at iteration #22: temp = 0.000000, timing cost = 74, wirelen = 764 
+Info: SA placement time 0.10s
+
+Info: Max frequency for clock 'clk$SB_IO_IN_$glb_clk': 192.16 MHz (PASS at 24.00 MHz)
+
+Info: Max delay <async>                       -> posedge clk$SB_IO_IN_$glb_clk: 6.53 ns
+Info: Max delay posedge clk$SB_IO_IN_$glb_clk -> <async>                      : 5.89 ns
+
+Info: Slack histogram:
+Info:  legend: * represents 1 endpoint(s)
+Info:          + represents [1,1) endpoint(s)
+Info: [ 35132,  35386) |******** 
+Info: [ 35386,  35640) |****** 
+Info: [ 35640,  35894) |* 
+Info: [ 35894,  36148) |* 
+Info: [ 36148,  36402) | 
+Info: [ 36402,  36656) |********************* 
+Info: [ 36656,  36910) |*************** 
+Info: [ 36910,  37164) |************** 
+Info: [ 37164,  37418) |********* 
+Info: [ 37418,  37672) |**************************** 
+Info: [ 37672,  37926) |***** 
+Info: [ 37926,  38180) |********************** 
+Info: [ 38180,  38434) |********************** 
+Info: [ 38434,  38688) |************************************** 
+Info: [ 38688,  38942) |************* 
+Info: [ 38942,  39196) |********** 
+Info: [ 39196,  39450) |************************* 
+Info: [ 39450,  39704) |************* 
+Info: [ 39704,  39958) |*********** 
+Info: [ 39958,  40212) |********************************************** 
+Info: Checksum: 0x5564cb8f
+
+Info: Routing..
+Info: Setting up routing queue.
+Info: Routing 516 arcs.
+Info:            |   (re-)routed arcs  |   delta    | remaining|       time spent     |
+Info:    IterCnt |  w/ripup   wo/ripup |  w/r  wo/r |      arcs| batch(sec) total(sec)|
+Info:        611 |       84        522 |   84   522 |         0|       0.15       0.15|
+Info: Routing complete.
+Info: Router1 time 0.15s
+Info: Checksum: 0x3965f63b
+
+Info: Critical path report for clock 'clk$SB_IO_IN_$glb_clk' (posedge -> posedge):
+Info: curr total
+Info:  0.5  0.5  Source u_rx.state_SB_DFFESR_Q_2_DFFLC.O
+Info:  0.6  1.1    Net u_rx.state[0] budget 7.881000 ns (5,8) -> (5,9)
+Info:                Sink u_rx.state_SB_LUT4_I1_LC.I1
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:  0.4  1.5  Source u_rx.state_SB_LUT4_I1_LC.O
+Info:  0.6  2.1    Net busy_SB_LUT4_O_I3[0] budget 7.907000 ns (5,9) -> (5,10)
+Info:                Sink wr_start_SB_LUT4_I3_LC.I2
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:  0.4  2.5  Source wr_start_SB_LUT4_I3_LC.O
+Info:  0.6  3.1    Net wr_start_SB_LUT4_I3_O[2] budget 7.907000 ns (5,10) -> (5,10)
+Info:                Sink wr_start_SB_LUT4_I3_O_SB_LUT4_I1_LC.I1
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:  0.4  3.5  Source wr_start_SB_LUT4_I3_O_SB_LUT4_I1_LC.O
+Info:  0.6  4.1    Net wr_start_SB_LUT4_I3_O_SB_LUT4_I1_O[2] budget 7.907000 ns (5,10) -> (5,11)
+Info:                Sink wr_start_SB_LUT4_I3_O_SB_LUT4_I1_O_SB_LUT4_I3_LC.I3
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:  0.3  4.4  Source wr_start_SB_LUT4_I3_O_SB_LUT4_I1_O_SB_LUT4_I3_LC.O
+Info:  1.8  6.2    Net wr_start_SB_LUT4_I3_O_SB_LUT4_I1_O_SB_LUT4_I3_O budget 7.907000 ns (5,11) -> (4,10)
+Info:                Sink u_tx.shreg_SB_DFFE_Q_D_SB_LUT4_O_LC.CEN
+Info:  0.1  6.3  Setup u_tx.shreg_SB_DFFE_Q_D_SB_LUT4_O_LC.CEN
+Info: 2.1 ns logic, 4.2 ns routing
+
+Info: Critical path report for cross-domain path '<async>' -> 'posedge clk$SB_IO_IN_$glb_clk':
+Info: curr total
+Info:  0.0  0.0  Source sda$sb_io.D_IN_0
+Info:  2.6  2.6    Net sda$SB_IO_IN budget 8.024000 ns (3,33) -> (4,10)
+Info:                Sink sda_SB_LUT4_I2_LC.I2
+Info:                Defined in:
+Info:                  ../src/i2c_top.v:41.19-46.6
+Info:                  ../src/i2c_master_tx.v:23.23-23.29
+Info:  0.4  2.9  Source sda_SB_LUT4_I2_LC.O
+Info:  0.6  3.5    Net u_tx.nack_r_SB_LUT4_I1_I2[1] budget 7.907000 ns (4,10) -> (4,10)
+Info:                Sink u_tx.nack_r_SB_LUT4_I1_LC.I2
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:  0.4  3.9  Source u_tx.nack_r_SB_LUT4_I1_LC.O
+Info:  0.6  4.5    Net u_tx.nack_r_SB_LUT4_I1_O[0] budget 7.907000 ns (4,10) -> (5,10)
+Info:                Sink wr_start_SB_LUT4_I3_O_SB_LUT4_I1_LC.I2
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:  0.4  4.9  Source wr_start_SB_LUT4_I3_O_SB_LUT4_I1_LC.O
+Info:  0.6  5.5    Net wr_start_SB_LUT4_I3_O_SB_LUT4_I1_O[2] budget 7.907000 ns (5,10) -> (5,11)
+Info:                Sink wr_start_SB_LUT4_I3_O_SB_LUT4_I1_O_SB_LUT4_I3_LC.I3
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:  0.3  5.8  Source wr_start_SB_LUT4_I3_O_SB_LUT4_I1_O_SB_LUT4_I3_LC.O
+Info:  1.8  7.6    Net wr_start_SB_LUT4_I3_O_SB_LUT4_I1_O_SB_LUT4_I3_O budget 7.907000 ns (5,11) -> (4,10)
+Info:                Sink u_tx.shreg_SB_DFFE_Q_D_SB_LUT4_O_LC.CEN
+Info:  0.1  7.7  Setup u_tx.shreg_SB_DFFE_Q_D_SB_LUT4_O_LC.CEN
+Info: 1.5 ns logic, 6.2 ns routing
+
+Info: Critical path report for cross-domain path 'posedge clk$SB_IO_IN_$glb_clk' -> '<async>':
+Info: curr total
+Info:  0.5  0.5  Source u_tx.state_SB_DFFESR_Q_1_D_SB_LUT4_O_LC.O
+Info:  0.6  1.1    Net u_tx.nack_r_SB_DFFE_Q_E_SB_LUT4_O_I2_SB_LUT4_O_1_I1[2] budget 7.881000 ns (5,9) -> (4,9)
+Info:                Sink tx_busy_SB_LUT4_O_LC.I1
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:  0.4  1.5  Source tx_busy_SB_LUT4_O_LC.O
+Info:  1.2  2.7    Net busy_SB_LUT4_O_I3[3] budget 13.450000 ns (4,9) -> (7,9)
+Info:                Sink busy_SB_LUT4_O_LC.I2
+Info:                Defined in:
+Info:                  /usr/bin/../share/yosys/ice40/cells_map.v:6.21-6.22
+Info:  0.4  3.1  Source busy_SB_LUT4_O_LC.O
+Info:  2.2  5.3    Net busy$SB_IO_OUT budget 13.449000 ns (7,9) -> (33,9)
+Info:                Sink busy$sb_io.D_OUT_0
+Info:                Defined in:
+Info:                  ../src/i2c_top.v:23.23-23.27
+Info: 1.3 ns logic, 4.0 ns routing
+
+Info: Max frequency for clock 'clk$SB_IO_IN_$glb_clk': 158.28 MHz (PASS at 24.00 MHz)
+
+Info: Max delay <async>                       -> posedge clk$SB_IO_IN_$glb_clk: 7.72 ns
+Info: Max delay posedge clk$SB_IO_IN_$glb_clk -> <async>                      : 5.33 ns
+
+Info: Slack histogram:
+Info:  legend: * represents 1 endpoint(s)
+Info:          + represents [1,1) endpoint(s)
+Info: [ 33947,  34260) |******* 
+Info: [ 34260,  34573) |* 
+Info: [ 34573,  34886) |*** 
+Info: [ 34886,  35199) |*** 
+Info: [ 35199,  35512) |**** 
+Info: [ 35512,  35825) |***************** 
+Info: [ 35825,  36138) |******** 
+Info: [ 36138,  36451) |********* 
+Info: [ 36451,  36764) |*************** 
+Info: [ 36764,  37077) |*************** 
+Info: [ 37077,  37390) |***************************** 
+Info: [ 37390,  37703) |************* 
+Info: [ 37703,  38016) |************* 
+Info: [ 38016,  38329) |************** 
+Info: [ 38329,  38642) |******************* 
+Info: [ 38642,  38955) |************** 
+Info: [ 38955,  39268) |************************ 
+Info: [ 39268,  39581) |***************** 
+Info: [ 39581,  39894) |*************************** 
+Info: [ 39894,  40207) |******************************************************** 
+1 warning, 0 errors
+
+Info: Program finished normally.

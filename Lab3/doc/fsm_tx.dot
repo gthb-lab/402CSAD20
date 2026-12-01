@@ -1,0 +1,21 @@
+digraph i2c_master_tx {
+  rankdir=TB; bgcolor=white; pad=0.3; nodesep=0.9; ranksep=0.45;
+  node [shape=plain, fontname="DejaVu Sans"];
+  edge [fontname="DejaVu Sans Mono", fontsize=9.5, color="#4c566a", fontcolor="#2e3440", arrowhead=onormal, arrowsize=0.9, penwidth=1.2];
+  label="i2c_master_tx — запис байта"; labelloc=t; fontname="DejaVu Sans Bold"; fontsize=14; fontcolor="#5e81ac";
+  IDLE [label=<<table border="2.5" cellborder="0" cellspacing="0" cellpadding="4" color="#5e81ac" bgcolor="#eceff4"><tr><td bgcolor="#5e81ac"><font color="white"><b>IDLE</b></font></td></tr><tr><td align="left"><font point-size="10">SCL = SDA = 1 (відпущені)</font></td></tr></table>>];
+  START [label=<<table border="1.2" cellborder="0" cellspacing="0" cellpadding="4" color="#5e81ac" bgcolor="#eceff4"><tr><td bgcolor="#5e81ac"><font color="white"><b>START</b></font></td></tr><tr><td align="left"><font point-size="10">SDA ↓ при SCL = 1</font></td></tr></table>>];
+  ADDR [label=<<table border="1.2" cellborder="0" cellspacing="0" cellpadding="4" color="#5e81ac" bgcolor="#eceff4"><tr><td bgcolor="#5e81ac"><font color="white"><b>ADDR</b></font></td></tr><tr><td align="left"><font point-size="10">7 біт адреси + W = 0</font></td></tr><tr><td align="left"><font point-size="10">SDA = shreg[7], зсув вліво</font></td></tr><tr><td align="left"><font point-size="10" color="#bf616a">↻ поки bit_idx ≠ 0</font></td></tr></table>>];
+  AACK [label=<<table border="1.2" cellborder="0" cellspacing="0" cellpadding="4" color="#5e81ac" bgcolor="#eceff4"><tr><td bgcolor="#5e81ac"><font color="white"><b>AACK</b></font></td></tr><tr><td align="left"><font point-size="10">Master відпускає SDA</font></td></tr><tr><td align="left"><font point-size="10">q2: читання ACK</font></td></tr></table>>];
+  DATA [label=<<table border="1.2" cellborder="0" cellspacing="0" cellpadding="4" color="#5e81ac" bgcolor="#eceff4"><tr><td bgcolor="#5e81ac"><font color="white"><b>DATA</b></font></td></tr><tr><td align="left"><font point-size="10">8 біт даних (MSB first)</font></td></tr><tr><td align="left"><font point-size="10" color="#bf616a">↻ поки bit_idx ≠ 0</font></td></tr></table>>];
+  DACK [label=<<table border="1.2" cellborder="0" cellspacing="0" cellpadding="4" color="#5e81ac" bgcolor="#eceff4"><tr><td bgcolor="#5e81ac"><font color="white"><b>DACK</b></font></td></tr><tr><td align="left"><font point-size="10">q2: читання ACK</font></td></tr></table>>];
+  STOP [label=<<table border="1.2" cellborder="0" cellspacing="0" cellpadding="4" color="#5e81ac" bgcolor="#eceff4"><tr><td bgcolor="#5e81ac"><font color="white"><b>STOP</b></font></td></tr><tr><td align="left"><font point-size="10">SDA ↑ при SCL = 1</font></td></tr><tr><td align="left"><font point-size="10">done, nack</font></td></tr></table>>];
+  IDLE -> START [label="start"];
+  START -> ADDR;
+  ADDR -> AACK [label="bit_idx=0"];
+  AACK -> DATA [label="SDA=0 (ACK)"];
+  AACK:e -> STOP:e [label="SDA=1 (NACK)", style=dashed, color="#bf616a", fontcolor="#bf616a"];
+  DATA -> DACK [label="bit_idx=0"];
+  DACK -> STOP;
+  STOP -> IDLE [label="q3", constraint=false];
+}
